@@ -1,6 +1,6 @@
 # Flame SMP
 
-> Flame SMP is a Minecraft SMP (survival multiplayer) server for Java and Bedrock players. Server address: flamesmp.dat.gg (Bedrock port 17910). This site is the official Flame SMP website and store.
+> Flame SMP is a Minecraft SMP (survival multiplayer) server for Java and Bedrock players. Java address: flamesmp.me. Bedrock address: mc.flamesmp.me, port 17910. This site is the official Flame SMP website and store.
 
 ## Pages
 

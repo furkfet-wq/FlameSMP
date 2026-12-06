@@ -6,12 +6,12 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flame SMP | Minecraft SMP Server for Java &amp; Bedrock</title>
-<meta name="description" content="Flame SMP is a Minecraft SMP server for Java and Bedrock. Join at flamesmp.dat.gg, get ranks, shards and crate keys in the store, and chat with us on Discord.">
+<meta name="description" content="Flame SMP is a Minecraft SMP server for Java and Bedrock. Join at flamesmp.me, get ranks, shards and crate keys in the store, and chat with us on Discord.">
 <link rel="canonical" href="https://flamesmp-store.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Flame SMP">
 <meta property="og:title" content="Flame SMP | Minecraft SMP Server">
-<meta property="og:description" content="Join Flame SMP at flamesmp.dat.gg, a Minecraft SMP server for Java and Bedrock players. Get ranks, shards and crate keys in the store and join our Discord.">
+<meta property="og:description" content="Join Flame SMP at flamesmp.me, a Minecraft SMP server for Java and Bedrock players. Get ranks, shards and crate keys in the store and join our Discord.">
 <meta property="og:url" content="https://flamesmp-store.com/">
 <meta property="og:image" content="https://flamesmp-store.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -35,7 +35,7 @@
       "name": "Flame SMP",
       "url": "https://flamesmp-store.com/",
       "logo": "https://flamesmp-store.com/img/logo.png",
-      "description": "Flame SMP is a Minecraft SMP server for Java and Bedrock players. Server address: flamesmp.dat.gg.",
+      "description": "Flame SMP is a Minecraft SMP server for Java and Bedrock players. Java address: flamesmp.me. Bedrock address: mc.flamesmp.me, port 17910.",
       "sameAs": [
         "https://discord.gg/95GuXDnyVC",
         "https://www.youtube.com/channel/UCuuaUF312YoQmD5rympsRGg"
@@ -47,7 +47,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preload" href="img/banner-store.webp?v=6" as="image" fetchpriority="high">
 <link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=20261127f">
+<link rel="stylesheet" href="assets/site.css?v=20261206a">
 <style>
 .home{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:88px 20px 0}
 .bento{width:min(1100px,100%);display:grid;gap:24px}
@@ -113,7 +113,7 @@
 .mc-row{display:flex;gap:10px}
 .mc-f{display:grid;gap:4px;align-content:start;min-width:0;flex:1 1 auto}
 .mc-port{flex:0 0 auto}
-.mc-port label{white-space:nowrap}
+.mc-f label{white-space:nowrap}
 .mc .cur{animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .t-join{cursor:pointer}
@@ -158,9 +158,9 @@
     <div class="row1">
       <div class="logo-col rise" style="--d:0ms">
         <a class="tile logo-tile" href="store.html" aria-label="Flame SMP store"><img src="img/logo.webp" alt="Flame SMP logo"></a>
-        <button class="ip-pill" data-copy="flamesmp.dat.gg" aria-label="Copy server address">
+        <button class="ip-pill" data-copy="flamesmp.me" aria-label="Copy Java server address">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
-          flamesmp.dat.gg
+          flamesmp.me
         </button>
       </div>
       <a class="tile t-store rise" style="--d:90ms" href="store.html">
@@ -195,11 +195,11 @@
         <h2 data-i18n="howToJoin">How To Join</h2>
         <span class="watch"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-i18n="watch">Watch video</span></span>
         <div class="mc">
-          <label for="mcName" data-i18n="srvName">Server Name</label>
-          <button id="mcName" data-copy="Flame SMP">Flame SMP<span class="cur">_</span></button>
+          <label for="mcJava" data-i18n="javaAddr">Java Address</label>
+          <button id="mcJava" data-copy="flamesmp.me">flamesmp.me<span class="cur">_</span></button>
           <div class="mc-row">
-            <div class="mc-f"><label for="mcAddr" data-i18n="srvAddr">Server Address</label>
-              <button id="mcAddr" data-copy="flamesmp.dat.gg">flamesmp.dat.gg</button></div>
+            <div class="mc-f"><label for="mcAddr" data-i18n="bedAddr">Bedrock Address</label>
+              <button id="mcAddr" data-copy="mc.flamesmp.me">mc.flamesmp.me</button></div>
             <div class="mc-f mc-port"><label for="mcPort" data-i18n="srvPort">Bedrock Port</label>
               <button id="mcPort" data-copy="17910">17910</button></div>
           </div>
@@ -212,8 +212,8 @@
   <footer id="footer" data-nosnippet></footer>
 </main>
 
-<script src="assets/i18n.js?v=20261127f"></script>
-<script src="assets/site.js?v=20261127f"></script>
-<script src="assets/index.js?v=20261127f"></script>
+<script src="assets/i18n.js?v=20261206a"></script>
+<script src="assets/site.js?v=20261206a"></script>
+<script src="assets/index.js?v=20261206a"></script>
 </body>
 </html>

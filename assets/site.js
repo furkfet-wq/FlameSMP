@@ -13,7 +13,7 @@ if (window.top !== window.self){
 }
 
 const CONFIG = {
-  serverIp: 'flamesmp.dat.gg',
+  serverIp: 'flamesmp.me',
   serverName: 'Flame SMP',
   supportEmail: 'support@flamesmp.me',
   discordInvite: '95GuXDnyVC',
@@ -262,7 +262,7 @@ function renderFooter(){
   f.className = 'foot rise';
   f.style.setProperty('--d', '500ms');
   f.innerHTML = `
-    <a href="index.html" class="fbrand"><img src="img/logo.webp" alt="" loading="lazy" decoding="async">FLAMESMP.DAT.GG</a>
+    <a href="index.html" class="fbrand"><img src="img/logo.webp" alt="" loading="lazy" decoding="async">FLAMESMP.ME</a>
     <span class="fnote">${t('notAssoc')}</span>
     <div class="soc">
       <a data-link="youtube" target="_blank" rel="noopener" aria-label="YouTube">${ICONS.youtube}</a>
