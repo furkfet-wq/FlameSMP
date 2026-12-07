@@ -188,70 +188,85 @@ document.addEventListener('click', e => { if (!e.target.closest('.pick')) closeP
    ========================================================= */
 const LEGAL = {
   privacy: { title:'Privacy Policy', body:`
-    <p>At Flame SMP, we value your personal data and are committed to protecting your privacy. This policy outlines how we handle, protect, and process the information collected when you use our web store or purchase digital items for our server.</p>
-    <h4>1. Information We Collect</h4>
-    <p>When you make a purchase or interact with our store, we may collect limited information necessary to fulfill your order, including:</p>
+    <p>This policy explains what information the Flame SMP store uses, why, and who else handles it. We keep it short and only say what we actually do. Last updated: 7 December 2026.</p>
+    <h4>1. What We Collect</h4>
     <ul>
-      <li><b>Minecraft Information:</b> your in-game username/IGN and UUID.</li>
-      <li><b>Contact Details:</b> your email address for order confirmation and receipts.</li>
-      <li><b>Technical Data:</b> your IP address and basic browser details for fraud prevention and security monitoring.</li>
-      <li><b>Transaction Records:</b> payment confirmation details provided by our payment processors. We do not store or have direct access to your credit card numbers or banking passwords.</li>
+      <li><b>Your Minecraft username</b> and whether you play Java or Bedrock. You type these in; we need them to deliver your purchase.</li>
+      <li><b>Order records:</b> what you bought, how many, when, the Stripe payment reference, and whether it was delivered. These are kept by our delivery system and our Minecraft server.</li>
+      <li><b>Payment details:</b> collected by Stripe, not by us. Stripe asks for your email address, card details and billing information. We never see or store your full card number. Our staff can see your email address and payment status in our Stripe account, for example to answer a support request or handle a refund.</li>
     </ul>
-    <h4>2. Complete Privacy &amp; Data Security</h4>
-    <p>All private information collected is kept completely private, encrypted, and secure. We implement appropriate technical and administrative security measures to prevent unauthorized access, loss, or misuse of your personal data.</p>
-    <h4>3. How We Use Your Information</h4>
-    <p>Information provided during checkout is strictly used for the following purposes:</p>
+    <p>We do not run user accounts or passwords on this website, and we do not use advertising or tracking cookies.</p>
+    <h4>2. Stored in Your Browser</h4>
+    <p>The website remembers a few settings in your own browser (local storage), so you don't have to enter them again: your chosen language, currency, Minecraft username, Java or Bedrock choice, and recent exchange rates. They stay on your device. Clearing your browser data removes them.</p>
+    <h4>3. Outside Services</h4>
+    <p>To work, the website and the store use these services. Each one receives your IP address when your browser contacts it, as any website does:</p>
     <ul>
-      <li>Processing payments and instantly delivering your in-game ranks, Shards, or perks.</li>
-      <li>Verifying transactions to protect against fraudulent activity and chargebacks.</li>
-      <li>Sending essential order receipts or providing customer support when requested.</li>
+      <li><b>Stripe</b> (payments): receives your payment details, email address and the Minecraft username you are buying for.</li>
+      <li><b>GitHub Pages</b> (hosts this website).</li>
+      <li><b>Cloudflare</b> (runs our delivery system and stores the order records described above).</li>
+      <li><b>mc-heads.net</b> (shows your Minecraft head picture; receives your Java username).</li>
+      <li><b>api.mcsrvstat.us</b> (shows whether the server is online and how many players are on).</li>
+      <li><b>Discord</b> (shows our Discord member count; support happens on our Discord server).</li>
+      <li><b>open.er-api.com</b> (exchange rates for showing prices in your currency).</li>
     </ul>
-    <h4>4. No Third-Party Sharing or Sale</h4>
-    <p>Your personal data is never sold, shared, rented, traded, or monetized under any circumstances. We will only share data with trusted third-party service providers (such as our payment processor, Stripe) solely to the extent necessary to complete your purchase.</p>
-    <h4>5. Your Rights &amp; Data Retention</h4>
-    <p>We retain transaction logs only for as long as necessary to fulfill accounting, security, and legal requirements. If you have questions about the data associated with your account or wish to request data removal, please contact our support team through our official Discord server.</p>` },
+    <p>Each service handles data under its own privacy policy. We do not sell, rent or trade your data, and we do not share it with anyone else unless the law requires it.</p>
+    <h4>4. How We Use It</h4>
+    <ul>
+      <li>To deliver your ranks, Shards, keys and bundles to the right Minecraft account.</li>
+      <li>To renew and end monthly ranks.</li>
+      <li>To handle refunds, chargebacks and support requests.</li>
+      <li>To keep the store safe from fraud and abuse.</li>
+    </ul>
+    <h4>5. How Long We Keep It</h4>
+    <p>We keep order records for as long as we need them for accounting, refunds, chargebacks and legal reasons. Stripe keeps payment records under its own rules.</p>
+    <h4>6. Security</h4>
+    <p>Only Flame SMP staff can see order records. Orders are passed from Stripe to our Minecraft server through signed, checked connections, and card payments are handled entirely by Stripe. No system is perfectly secure, but we work to protect your information.</p>
+    <h4>7. Your Rights</h4>
+    <p>You can ask to see the information we hold about you, have it corrected, or have it deleted where we don't need to keep it. Contact us on our official Discord server or by the email address at the bottom of this page.</p>` },
 
   terms: { title:'Terms of Service', body:`
     <h4>1. Acceptance of Terms</h4>
-    <p>By purchasing any digital item, rank, package, virtual currency, or service ("Virtual Goods") from this store, you explicitly agree to be bound by these Terms of Service. If you do not agree, do not complete your purchase.</p>
-    <h4>2. Nature of Virtual Goods &amp; Strict Non-Transferability</h4>
-    <p>All Virtual Goods sold on this store are intangible, non-physical digital assets delivered directly to your designated Minecraft account. You acquire a limited, non-exclusive, revocable license to access and use these digital goods on this server network only.</p>
-    <p>All Virtual Goods are strictly non-transferable. Virtual items, ranks, and perks are permanently locked to the specific Minecraft username provided at checkout and cannot be moved, transferred, traded, shared, or reassigned to another account, player, or server under any circumstances. You do not acquire any legal ownership, personal property right, or monetary entitlement in any Virtual Goods.</p>
-    <h4>3. Server Rules and Disciplinary Actions</h4>
-    <p>Purchasing Virtual Goods does not grant immunity from server rules or community standards. If your Minecraft account is temporarily muted, kicked, or permanently banned from the server network or Discord for violating server rules, safety guidelines, or cheating policies, you forfeit access to all active ranks, items, and perks associated with your account. No compensation, account transfer, or refund will be issued under any circumstances following a disciplinary action.</p>
-    <h4>4. Service Availability, Modifications, and Wipes</h4>
-    <p>Virtual Goods exist solely within the server network. We reserve the right to alter, rebalance, update, or remove virtual items, rank features, or server mechanics at any time to preserve server integrity and gameplay balance. Furthermore, temporary downtime, scheduled maintenance, or periodic server resets/wipes do not entitle any account to item transfers, refunds, or replacements.</p>
-    <h4>5. Anti-Fraud &amp; Chargeback Policy</h4>
-    <p>Opening a dispute, chargeback, or payment claim without prior written authorization from server administration is strictly prohibited and constitutes a material breach of contract. Any account associated with an unauthorized chargeback or payment dispute will be automatically and permanently banned from the server network, webstore, and affiliated platforms, and recorded on global fraud prevention databases.</p>` },
+    <p>By purchasing any digital item, rank, package, virtual currency, or service ("Virtual Goods") from this store, you agree to these Terms of Service. If you do not agree, do not complete your purchase.</p>
+    <h4>2. Nature of Virtual Goods &amp; Non-Transferability</h4>
+    <p>All Virtual Goods sold on this store are digital items delivered to the Minecraft account you name at checkout. You receive a limited, non-exclusive, revocable license to use them on the Flame SMP server only. They have no cash value.</p>
+    <p>Virtual Goods are locked to the Minecraft username provided at checkout and cannot be moved, transferred, traded, shared, or reassigned to another account, player, or server. Please check the username before you pay.</p>
+    <h4>3. Monthly Ranks (Subscriptions)</h4>
+    <p>Monthly ranks are charged every month until you cancel. Each paid month gives the rank and that month's Shards again. You can cancel at any time by contacting us on Discord or by email; the rank then ends when the last paid month is over. If a payment fails and the subscription is cancelled, the rank is removed. If a payment is refunded or charged back, the rank is removed.</p>
+    <h4>4. Server Rules and Disciplinary Actions</h4>
+    <p>Purchasing Virtual Goods does not grant immunity from server rules or community standards. If your Minecraft account is muted, kicked, or banned from the server or Discord for breaking the rules, cheating, or safety guidelines, you lose access to your ranks, items, and perks for that time. No compensation or account transfer is given following a disciplinary action.</p>
+    <h4>5. Service Availability, Modifications, and Wipes</h4>
+    <p>Virtual Goods exist only within the Flame SMP server. We may change, rebalance, update, or remove virtual items, rank features, or server mechanics to keep the game fair and working. Downtime, maintenance, or server resets/wipes do not entitle any account to transfers or replacements, except where the law says otherwise.</p>
+    <h4>6. Chargebacks &amp; Fraud</h4>
+    <p>If something is wrong with your order, please contact us first: most problems can be fixed quickly. If a payment is charged back or refunded, the ranks and items it paid for are removed automatically. Chargebacks made to obtain items without paying, and other payment fraud, may lead to a permanent ban from the server and the store.</p>` },
 
   refund: { title:'Refund Policy', body:`
     <h4>1. General Policy</h4>
-    <p>All purchases made on the Flame SMP store, including but not limited to ranks, Shards, virtual items, claims, and in-game perks, are digital goods and non-tangible services. Because digital content is delivered immediately upon purchase, all transactions are final and strictly non-refundable, except where explicitly required by applicable law or granted at the sole discretion of the Flame SMP management team.</p>
-    <h4>2. Immediate Delivery &amp; Waiver of Cancellation</h4>
-    <p>By completing a transaction on our store, you acknowledge and agree that:</p>
+    <p>All purchases on the Flame SMP store, including ranks, Shards, keys, bundles and in-game perks, are digital content that is delivered automatically, usually within moments of payment. Because of this, purchases are generally not refundable once delivered, except where the law requires it or where Flame SMP staff decide to make an exception.</p>
+    <h4>2. Immediate Delivery &amp; Your Right to Cancel</h4>
     <ul>
-      <li>Delivery of your digital goods or ranks begins immediately upon payment processing.</li>
-      <li>To the maximum extent permitted by law, you expressly waive any right of withdrawal, statutory cooling-off period, or cancellation once the delivery of digital content has commenced.</li>
+      <li>When you pay, you ask us to start delivering your digital content straight away.</li>
+      <li>You agree that, once delivery has started, you lose the 14-day right to cancel that consumers in the UK and EU would otherwise have.</li>
+      <li>Monthly ranks can still be cancelled at any time for future months (see the Terms of Service).</li>
     </ul>
     <h4>3. Non-Refundable Circumstances</h4>
-    <p>Refunds will not be issued under any of the following conditions:</p>
+    <p>Unless the law requires otherwise, refunds are not given for:</p>
     <ul>
-      <li><b>Punitive Actions:</b> account bans, mutes, or suspensions resulting from violations of the Flame SMP server rules or Terms of Service.</li>
-      <li><b>Gameplay &amp; Server Changes:</b> loss of virtual items, Shards, or perks due to standard gameplay, server resets, updates, bug fixes, or economy balancing.</li>
-      <li><b>Accidental Purchases:</b> mistaken transactions, buyers' remorse, or purchasing perks/items for the wrong username.</li>
-      <li><b>Account Security:</b> purchases made due to compromised Minecraft or Discord accounts resulting from user negligence (e.g. sharing login details or failing to secure credentials).</li>
-      <li><b>Unauthorized Trading:</b> real-money transactions (RMT) or trading performed outside official Flame SMP store channels.</li>
+      <li><b>Punitive Actions:</b> bans, mutes, or suspensions for breaking the Flame SMP server rules or Terms of Service.</li>
+      <li><b>Gameplay &amp; Server Changes:</b> loss of virtual items, Shards, or perks due to normal gameplay, server resets, updates, bug fixes, or economy balancing.</li>
+      <li><b>Accidental Purchases:</b> change of mind, or purchases for the wrong username.</li>
+      <li><b>Account Security:</b> purchases made from your account because you shared or did not protect your Minecraft, Discord, or payment login details.</li>
+      <li><b>Unauthorized Trading:</b> real-money trading (RMT) or trades made outside the official Flame SMP store.</li>
     </ul>
-    <h4>4. Chargebacks, Disputes &amp; Fraud Prevention</h4>
-    <p>Initiating a chargeback, payment reversal, or bank dispute without contacting our support team first is a direct breach of our store terms. Any forced chargeback will result in an immediate and permanent network ban across the Flame SMP server and store, as well as the immediate revocation of all purchased ranks and items. Flame SMP reserves the right to contest all unauthorized disputes by providing evidence of transaction logs, IP logs, delivery receipts, and server activity to payment processors.</p>
+    <h4>4. Chargebacks &amp; Disputes</h4>
+    <p>Please contact our support team before opening a chargeback or bank dispute; we can usually sort out problems faster. If a payment is refunded or charged back, all ranks and items it paid for are removed automatically. We may give our payment processor our order and delivery records to answer a dispute.</p>
     <h4>5. Exceptional Circumstances</h4>
-    <p>In rare cases (such as a technical system error leading to double billing), Flame SMP management may, at its sole discretion, review and approve a refund or issue store credit. Any approved exception is handled on a case-by-case basis and does not establish a precedent or legal obligation for future requests.</p>
+    <p>If something goes wrong on our side (for example a double charge, or an order that was never delivered), contact us and we will put it right, by delivering the order or giving a refund.</p>
     <h4>6. Payments &amp; Fulfilment</h4>
-    <p>Payments on this store are processed securely by Stripe. Flame SMP handles product fulfilment and billing support.</p>
+    <p>Payments on this store are processed by Stripe. Flame SMP handles product delivery and billing support.</p>
     <h4>7. Statutory Consumer Rights</h4>
-    <p>Nothing in this Refund Policy excludes, restricts, or modifies any consumer rights or statutory guarantees that cannot be excluded under applicable consumer protection laws (including UK, EU, US, and local jurisdiction rules).</p>
+    <p>Nothing in this Refund Policy removes or limits any consumer rights you have by law (including UK, EU, US, and local rules). For example, if digital content is faulty or not as described, you may have a right to a repair, replacement, or refund.</p>
     <h4>8. Contact &amp; Support</h4>
-    <p>If you experience any issues with your order or have questions regarding a billing problem, please open a support ticket on our official Flame SMP Discord server or contact store support before reaching out to payment providers.</p>` }
+    <p>If you have a problem with your order or a billing question, open a support ticket on our official Flame SMP Discord server or email us at the address at the bottom of this page.</p>` }
 };
 
 /* =========================================================
