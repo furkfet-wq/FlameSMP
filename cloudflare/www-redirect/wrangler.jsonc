@@ -1,0 +1,8 @@
+// Worker "flamesmp-store-www": sends www.flamesmp-store.com to https://flamesmp-store.com (same path + query).
+// Custom domain www.flamesmp-store.com is attached in Cloudflare (Workers > flamesmp-store-www > Domains).
+{
+  "name": "flamesmp-store-www",
+  "main": "index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false
+}

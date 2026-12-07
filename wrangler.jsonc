@@ -1,9 +1,10 @@
 // Cloudflare hosting for flamesmp-store.com (static files only, no server code).
-// Deploy: npx wrangler deploy (from this folder). GitHub Pages (.github/workflows/static.yml) stays as a backup copy.
+// Live on flamesmp-store.com since 2026-12-07 (custom domain). Deploy: npx wrangler deploy (from this folder).
+// GitHub Pages (.github/workflows/static.yml) still builds a backup copy at furkfet-wq.github.io.
 {
   "name": "flamesmp-store",
   "compatibility_date": "2026-11-01",
-  "workers_dev": true,
+  "workers_dev": false,
   "assets": {
     "directory": ".",
     // keep URLs exactly as on GitHub Pages: /store.html stays /store.html
