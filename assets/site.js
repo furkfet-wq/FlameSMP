@@ -289,6 +289,7 @@ function renderFooter(){
       <a href="store.html">${t('store')}</a>
       <a data-link="discord" target="_blank" rel="noopener">Discord</a>
       <a href="support.html">${t('support')}</a>
+      <a href="server.html">About the server</a>
       <a data-link="rules" target="_blank" rel="noopener">${t('rules')}</a>
       <a data-link="contact">${t('contact')}</a>
       <a href="?legal=privacy" data-legal="privacy">${t('privacy')}</a>

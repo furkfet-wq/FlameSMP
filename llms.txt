@@ -1,15 +1,18 @@
 # Flame SMP
 
-> Flame SMP is a Minecraft SMP (survival multiplayer) server for Java and Bedrock players. Java address: flamesmp.me. Bedrock address: mc.flamesmp.me, port 17910. This site is the official Flame SMP website and store.
+> Flame SMP is a Minecraft SMP (survival multiplayer) server for Java and Bedrock players. Java address: flamesmp.me. Bedrock address: mc.flamesmp.me, port 17910. It is an economy survival server with no crystal PvP (fights are balanced around swords), no land claims, raiding allowed, keep inventory off and no season resets. This site is the official Flame SMP website and store.
 
 ## Pages
 
+- [About the server](https://flamesmp-store.com/server.html): what Flame SMP is, how to join, gameplay rules, economy and anti-cheat, as questions and answers.
 - [Home](https://flamesmp-store.com/): server address, how to join, Discord and support links.
 - [Store](https://flamesmp-store.com/store.html): monthly ranks (Flame, Flame+, Flame++, Flame+++), bundles, shard packs and crate keys. Prices are in GBP and payment is by card through Stripe. Purchases are delivered in game to the Minecraft username given at checkout.
 - [Support](https://flamesmp-store.com/support.html): ban and mute appeals, player reports, bug reports, media applications and connection help, all handled on Discord.
 
 ## Community
 
+- [Minecraft-MP listing](https://minecraft-mp.com/server-s368225): live status and votes.
+- [MinecraftServers.org listing](https://minecraftservers.org/server/697452): live status and votes.
 - [Discord](https://discord.gg/95GuXDnyVC): support, announcements and the player community.
 - [YouTube](https://www.youtube.com/channel/UCuuaUF312YoQmD5rympsRGg): Flame SMP videos and Shorts.
 
