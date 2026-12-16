@@ -24,16 +24,16 @@ const PAY = {
 const RANKS = [
   { id:'flame', name:'Flame', price:7, monthly:true, crest:['#ffe08a','#ff7a1f'], tier:1,
     grad:'linear-gradient(100deg,#ffc471,#ff9a3c)', ink:'#2a1406', glow:'rgba(255,154,60,.7)',
-    perks:[['shard','sh',500],['home','pHomes',6],['gavel','pAuction',45],['box','pOrders',45],['flame','pTitle','Flame'],['globe','pRtp'],['chat','pRole'],['shield','pQueue']] },
+    perks:[['shard','sh',500],['home','pHomes',6],['gavel','pAuction',45],['box','pOrders',45],['target','pMissions',4],['flame','pTitle','Flame'],['globe','pRtp'],['chat','pRole','Flame'],['shield','pQueue']] },
   { id:'flameplus', name:'Flame+', price:10, monthly:true, crest:['#fff3b0','#ffb020'], tier:2,
     grad:'linear-gradient(100deg,#ffa257,#ff6a2b)', ink:'#2a0f04', glow:'rgba(255,106,43,.7)',
-    perks:[['shard','sh',1000],['home','pHomes',8],['gavel','pAuction',90],['box','pOrders',90],['lock','pVault',54],['flame','pTitle','Flame +'],['globe','pRtp'],['chat','pRole'],['zap','pChat'],['shield','pQueue']] },
+    perks:[['shard','sh',1000],['home','pHomes',8],['gavel','pAuction',90],['box','pOrders',90],['target','pMissions',6],['lock','pVault',54],['flame','pTitle','Flame +'],['globe','pRtp'],['chat','pRole','Flame +'],['zap','pChat'],['shield','pQueue']] },
   { id:'flamepp', name:'Flame++', price:15, monthly:true, featured:true, crest:['#ffd6a0','#ff3b5c'], tier:3,
     grad:'linear-gradient(100deg,#ff5f38,#dc2458)', ink:'#ffffff', glow:'rgba(230,40,80,.75)',
-    perks:[['shard','sh',2500],['home','pHomes',10],['gavel','pAuction',135],['box','pOrders',135],['lock','pVault',105],['flame','pTitle','Flame ++'],['globe','pRtp'],['chat','pRole'],['zap','pChat'],['shield','pQueue']] },
+    perks:[['shard','sh',2500],['home','pHomes',10],['gavel','pAuction',135],['box','pOrders',135],['target','pMissions',8],['lock','pVault',105],['flame','pTitle','Flame ++'],['globe','pRtp'],['chat','pRole','Flame ++'],['zap','pChat'],['shield','pQueue']] },
   { id:'prestige', name:'Flame+++', price:75, monthly:true, crest:['#f3e1ff','#a855f7'], tier:4, big:true,
     grad:'linear-gradient(100deg,#c48dff,#8646f5)', ink:'#ffffff', glow:'rgba(150,80,255,.75)',
-    perks:[['shard','sh',13000],['home','pHomes',15],['gavel','pAuction',135],['box','pOrders',135],['lock','pVault',105],['flame','pTitle','Flame +++'],['globe','pRtp'],['chat','pRole'],['zap','pChat'],['shield','pQueue']] }
+    perks:[['shard','sh',13000],['home','pHomes',15],['gavel','pAuction',135],['box','pOrders',135],['target','pMissions',10],['lock','pVault',105],['flame','pTitle','Flame +++'],['globe','pRtp'],['chat','pRole','Flame +++'],['zap','pChat'],['shield','pQueue']] }
 ];
 /* bundles look like ranks (crate art instead of a shield); loot = [picture, amount, name] shown as tiles */
 const BUNDLES = [
@@ -71,6 +71,7 @@ const P = {
   palette:'<circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2a10 10 0 0 0 0 20c.9 0 1.6-.7 1.6-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7h2A5.6 5.6 0 0 0 22 11c0-5-4.5-9-10-9z"/>',
   zap:'<path d="M13 2 3 14h9l-1 8 10-12h-9z"/>',
   cart:'<circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/>',
+  target:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
   user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>'
 };
 const svg = (n, w=2.2) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${P[n]}</svg>`;
