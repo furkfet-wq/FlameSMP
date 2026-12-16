@@ -24,16 +24,16 @@ const PAY = {
 const RANKS = [
   { id:'flame', name:'Flame', price:7, monthly:true, crest:['#ffe08a','#ff7a1f'], tier:1,
     grad:'linear-gradient(100deg,#ffc471,#ff9a3c)', ink:'#2a1406', glow:'rgba(255,154,60,.7)',
-    perks:[['shard','sh',500],['home','pHomes',6],['gavel','pAuction',45],['box','pOrders',45],['target','pMissions',4],['flame','pTitle','Flame'],['globe','pRtp'],['chat','pRole','Flame'],['shield','pQueue']] },
+    perks:[['shard','sh',500],['home','pHomes',6],['gavel','pAuction',45],['box','pOrders',45],['target','pMissions',4],['flame','pTitle','Flame'],['globe','pRtp'],['shield','pQueue']] },
   { id:'flameplus', name:'Flame+', price:10, monthly:true, crest:['#fff3b0','#ffb020'], tier:2,
     grad:'linear-gradient(100deg,#ffa257,#ff6a2b)', ink:'#2a0f04', glow:'rgba(255,106,43,.7)',
-    perks:[['shard','sh',1000],['home','pHomes',8],['gavel','pAuction',90],['box','pOrders',90],['target','pMissions',6],['lock','pVault',54],['flame','pTitle','Flame +'],['globe','pRtp'],['chat','pRole','Flame +'],['zap','pChat'],['shield','pQueue']] },
+    perks:[['shard','sh',1000],['home','pHomes',8],['gavel','pAuction',90],['box','pOrders',90],['target','pMissions',6],['lock','pVault',54],['flame','pTitle','Flame +'],['globe','pRtp'],['zap','pChat'],['shield','pQueue']] },
   { id:'flamepp', name:'Flame++', price:15, monthly:true, featured:true, crest:['#ffd6a0','#ff3b5c'], tier:3,
     grad:'linear-gradient(100deg,#ff5f38,#dc2458)', ink:'#ffffff', glow:'rgba(230,40,80,.75)',
-    perks:[['shard','sh',2500],['home','pHomes',10],['gavel','pAuction',135],['box','pOrders',135],['target','pMissions',8],['lock','pVault',105],['flame','pTitle','Flame ++'],['globe','pRtp'],['chat','pRole','Flame ++'],['zap','pChat'],['shield','pQueue']] },
+    perks:[['shard','sh',2500],['home','pHomes',10],['gavel','pAuction',135],['box','pOrders',135],['target','pMissions',8],['lock','pVault',105],['flame','pTitle','Flame ++'],['globe','pRtp'],['zap','pChat'],['shield','pQueue']] },
   { id:'prestige', name:'Flame+++', price:75, monthly:true, crest:['#f3e1ff','#a855f7'], tier:4, big:true,
     grad:'linear-gradient(100deg,#c48dff,#8646f5)', ink:'#ffffff', glow:'rgba(150,80,255,.75)',
-    perks:[['shard','sh',13000],['home','pHomes',15],['gavel','pAuction',135],['box','pOrders',135],['target','pMissions',10],['lock','pVault',105],['flame','pTitle','Flame +++'],['globe','pRtp'],['chat','pRole','Flame +++'],['zap','pChat'],['shield','pQueue']] }
+    perks:[['shard','sh',13000],['home','pHomes',15],['gavel','pAuction',135],['box','pOrders',135],['target','pMissions',10],['lock','pVault',105],['flame','pTitle','Flame +++'],['globe','pRtp'],['zap','pChat'],['shield','pQueue']] }
 ];
 /* bundles look like ranks (crate art instead of a shield); loot = [picture, amount, name] shown as tiles */
 const BUNDLES = [
