@@ -56,7 +56,7 @@ en:{
   t1:"Ban Appeal", d1:"Appeal an active ban on your account.", t2:"Mute Appeal", d2:"Appeal an active mute on your account.",
   t3:"Media", d3:"Apply for content creator perks after meeting the requirements.", t4:"Player Report", d4:"Report another player for breaking the rules.",
   t5:"Bug Report", d5:"Report a bug or issue you ran into on the server.", t6:"Connection Issues", d6:"Get help connecting to the server.",
-  useDc:"Use Discord to get our helpful support!", openDc:"Open Discord", cancelSub:"Cancel subscription", enOnly:"This policy is available in English only.",
+  useDc:"Use Discord to get our helpful support!", openDc:"Open Discord", cancelSub:"Manage subscription", enOnly:"This policy is available in English only.",
   lang:"Language", cur:"Currency", search:"Search", vat:"+ VAT"
 },
 es:{
@@ -79,7 +79,7 @@ es:{
   t1:"Apelar baneo", d1:"Apela un baneo activo en tu cuenta.", t2:"Apelar silencio", d2:"Apela un silencio activo en tu cuenta.",
   t3:"Media", d3:"Solicita ventajas de creador de contenido tras cumplir los requisitos.", t4:"Reportar jugador", d4:"Reporta a otro jugador por romper las reglas.",
   t5:"Reportar error", d5:"Reporta un error o problema que encontraste en el servidor.", t6:"Problemas de conexión", d6:"Obtén ayuda para conectarte al servidor.",
-  useDc:"¡Usa Discord para recibir nuestra ayuda!", openDc:"Abrir Discord", cancelSub:"Cancelar suscripción", enOnly:"Esta política solo está disponible en inglés.",
+  useDc:"¡Usa Discord para recibir nuestra ayuda!", openDc:"Abrir Discord", cancelSub:"Gestionar suscripción", enOnly:"Esta política solo está disponible en inglés.",
   lang:"Idioma", cur:"Moneda", search:"Buscar", vat:"+ IVA"
 },
 pt:{
@@ -102,7 +102,7 @@ pt:{
   t1:"Recurso de banimento", d1:"Recorra de um banimento ativo na sua conta.", t2:"Recurso de silenciamento", d2:"Recorra de um silenciamento ativo na sua conta.",
   t3:"Mídia", d3:"Candidate-se às vantagens de criador de conteúdo após cumprir os requisitos.", t4:"Denunciar jogador", d4:"Denuncie outro jogador por quebrar as regras.",
   t5:"Reportar bug", d5:"Reporte um bug ou problema que você encontrou no servidor.", t6:"Problemas de conexão", d6:"Receba ajuda para se conectar ao servidor.",
-  useDc:"Use o Discord para receber nosso suporte!", openDc:"Abrir Discord", cancelSub:"Cancelar assinatura", enOnly:"Esta política está disponível apenas em inglês.",
+  useDc:"Use o Discord para receber nosso suporte!", openDc:"Abrir Discord", cancelSub:"Gerenciar assinatura", enOnly:"Esta política está disponível apenas em inglês.",
   lang:"Idioma", cur:"Moeda", search:"Pesquisar", vat:"+ impostos"
 },
 fr:{
@@ -125,7 +125,7 @@ fr:{
   t1:"Appel de bannissement", d1:"Conteste un bannissement actif sur ton compte.", t2:"Appel de mute", d2:"Conteste un mute actif sur ton compte.",
   t3:"Médias", d3:"Postule aux avantages créateur de contenu après avoir rempli les conditions.", t4:"Signaler un joueur", d4:"Signale un joueur qui enfreint les règles.",
   t5:"Signaler un bug", d5:"Signale un bug ou un problème rencontré sur le serveur.", t6:"Problèmes de connexion", d6:"Obtiens de l'aide pour te connecter au serveur.",
-  useDc:"Utilise Discord pour obtenir notre aide !", openDc:"Ouvrir Discord", cancelSub:"Résilier l'abonnement", enOnly:"Cette politique est disponible uniquement en anglais.",
+  useDc:"Utilise Discord pour obtenir notre aide !", openDc:"Ouvrir Discord", cancelSub:"Gérer l'abonnement", enOnly:"Cette politique est disponible uniquement en anglais.",
   lang:"Langue", cur:"Devise", search:"Rechercher", vat:"+ TVA"
 },
 de:{
@@ -148,7 +148,7 @@ de:{
   t1:"Bann-Einspruch", d1:"Lege Einspruch gegen einen aktiven Bann ein.", t2:"Mute-Einspruch", d2:"Lege Einspruch gegen einen aktiven Mute ein.",
   t3:"Medien", d3:"Bewirb dich für Creator-Vorteile, wenn du die Anforderungen erfüllst.", t4:"Spieler melden", d4:"Melde einen Spieler, der gegen die Regeln verstößt.",
   t5:"Bug melden", d5:"Melde einen Bug oder ein Problem auf dem Server.", t6:"Verbindungsprobleme", d6:"Hilfe beim Verbinden mit dem Server.",
-  useDc:"Nutze Discord für unseren Support!", openDc:"Discord öffnen", cancelSub:"Abo kündigen", enOnly:"Diese Richtlinie ist nur auf Englisch verfügbar.",
+  useDc:"Nutze Discord für unseren Support!", openDc:"Discord öffnen", cancelSub:"Abo verwalten", enOnly:"Diese Richtlinie ist nur auf Englisch verfügbar.",
   lang:"Sprache", cur:"Währung", search:"Suchen", vat:"zzgl. MwSt."
 },
 it:{
@@ -171,7 +171,7 @@ it:{
   t1:"Ricorso ban", d1:"Fai ricorso contro un ban attivo sul tuo account.", t2:"Ricorso mute", d2:"Fai ricorso contro un mute attivo sul tuo account.",
   t3:"Media", d3:"Candidati ai vantaggi per creator dopo aver soddisfatto i requisiti.", t4:"Segnala giocatore", d4:"Segnala un giocatore che infrange le regole.",
   t5:"Segnala bug", d5:"Segnala un bug o un problema riscontrato sul server.", t6:"Problemi di connessione", d6:"Ottieni aiuto per connetterti al server.",
-  useDc:"Usa Discord per ricevere il nostro supporto!", openDc:"Apri Discord", cancelSub:"Annulla abbonamento", enOnly:"Questa informativa è disponibile solo in inglese.",
+  useDc:"Usa Discord per ricevere il nostro supporto!", openDc:"Apri Discord", cancelSub:"Gestisci abbonamento", enOnly:"Questa informativa è disponibile solo in inglese.",
   lang:"Lingua", cur:"Valuta", search:"Cerca", vat:"+ IVA"
 },
 nl:{
@@ -194,7 +194,7 @@ nl:{
   t1:"Ban-bezwaar", d1:"Maak bezwaar tegen een actieve ban op je account.", t2:"Mute-bezwaar", d2:"Maak bezwaar tegen een actieve mute op je account.",
   t3:"Media", d3:"Vraag creator-voordelen aan als je aan de eisen voldoet.", t4:"Speler melden", d4:"Meld een speler die de regels breekt.",
   t5:"Bug melden", d5:"Meld een bug of probleem op de server.", t6:"Verbindingsproblemen", d6:"Krijg hulp bij het verbinden met de server.",
-  useDc:"Gebruik Discord voor onze hulp!", openDc:"Discord openen", cancelSub:"Abonnement opzeggen", enOnly:"Dit beleid is alleen in het Engels beschikbaar.",
+  useDc:"Gebruik Discord voor onze hulp!", openDc:"Discord openen", cancelSub:"Abonnement beheren", enOnly:"Dit beleid is alleen in het Engels beschikbaar.",
   lang:"Taal", cur:"Valuta", search:"Zoeken", vat:"excl. btw"
 },
 pl:{
@@ -217,7 +217,7 @@ pl:{
   t1:"Odwołanie od bana", d1:"Odwołaj się od aktywnego bana na koncie.", t2:"Odwołanie od wyciszenia", d2:"Odwołaj się od aktywnego wyciszenia na koncie.",
   t3:"Media", d3:"Złóż wniosek o korzyści twórcy po spełnieniu wymagań.", t4:"Zgłoś gracza", d4:"Zgłoś gracza, który łamie zasady.",
   t5:"Zgłoś błąd", d5:"Zgłoś błąd lub problem na serwerze.", t6:"Problemy z połączeniem", d6:"Uzyskaj pomoc z połączeniem z serwerem.",
-  useDc:"Skorzystaj z Discorda, aby uzyskać pomoc!", openDc:"Otwórz Discord", cancelSub:"Anuluj subskrypcję", enOnly:"Ta polityka jest dostępna tylko po angielsku.",
+  useDc:"Skorzystaj z Discorda, aby uzyskać pomoc!", openDc:"Otwórz Discord", cancelSub:"Zarządzaj subskrypcją", enOnly:"Ta polityka jest dostępna tylko po angielsku.",
   lang:"Język", cur:"Waluta", search:"Szukaj", vat:"+ VAT"
 },
 tr:{
@@ -240,7 +240,7 @@ tr:{
   t1:"Ban İtirazı", d1:"Hesabındaki aktif bir bana itiraz et.", t2:"Susturma İtirazı", d2:"Hesabındaki aktif bir susturmaya itiraz et.",
   t3:"Medya", d3:"Şartları karşıladıktan sonra içerik üretici ayrıcalıklarına başvur.", t4:"Oyuncu Şikayeti", d4:"Kuralları çiğneyen bir oyuncuyu bildir.",
   t5:"Hata Bildirimi", d5:"Sunucuda karşılaştığın bir hatayı veya sorunu bildir.", t6:"Bağlantı Sorunları", d6:"Sunucuya bağlanmak için yardım al.",
-  useDc:"Yardım almak için Discord'u kullan!", openDc:"Discord'u aç", cancelSub:"Aboneliği iptal et", enOnly:"Bu politika yalnızca İngilizce olarak mevcuttur.",
+  useDc:"Yardım almak için Discord'u kullan!", openDc:"Discord'u aç", cancelSub:"Aboneliği yönet", enOnly:"Bu politika yalnızca İngilizce olarak mevcuttur.",
   lang:"Dil", cur:"Para birimi", search:"Ara", vat:"+ KDV"
 },
 ru:{
@@ -263,7 +263,7 @@ ru:{
   t1:"Апелляция бана", d1:"Обжалуй активный бан на своём аккаунте.", t2:"Апелляция мута", d2:"Обжалуй активный мут на своём аккаунте.",
   t3:"Медиа", d3:"Подай заявку на бонусы для авторов контента, если выполняешь требования.", t4:"Жалоба на игрока", d4:"Пожалуйся на игрока, нарушающего правила.",
   t5:"Сообщить о баге", d5:"Сообщи о баге или проблеме на сервере.", t6:"Проблемы с подключением", d6:"Помощь с подключением к серверу.",
-  useDc:"Пиши в Discord, и мы поможем!", openDc:"Открыть Discord", cancelSub:"Отменить подписку", enOnly:"Эта политика доступна только на английском.",
+  useDc:"Пиши в Discord, и мы поможем!", openDc:"Открыть Discord", cancelSub:"Управлять подпиской", enOnly:"Эта политика доступна только на английском.",
   lang:"Язык", cur:"Валюта", search:"Поиск", vat:"+ НДС"
 },
 uk:{
@@ -286,7 +286,7 @@ uk:{
   t1:"Апеляція бану", d1:"Оскарж активний бан свого акаунта.", t2:"Апеляція муту", d2:"Оскарж активний мут свого акаунта.",
   t3:"Медіа", d3:"Подай заявку на бонуси для авторів контенту, якщо виконуєш вимоги.", t4:"Скарга на гравця", d4:"Поскаржся на гравця, який порушує правила.",
   t5:"Повідомити про баг", d5:"Повідом про баг або проблему на сервері.", t6:"Проблеми з підключенням", d6:"Допомога з підключенням до сервера.",
-  useDc:"Пиши в Discord, і ми допоможемо!", openDc:"Відкрити Discord", cancelSub:"Скасувати підписку", enOnly:"Ця політика доступна лише англійською.",
+  useDc:"Пиши в Discord, і ми допоможемо!", openDc:"Відкрити Discord", cancelSub:"Керувати підпискою", enOnly:"Ця політика доступна лише англійською.",
   lang:"Мова", cur:"Валюта", search:"Пошук", vat:"+ ПДВ"
 },
 cs:{
@@ -309,7 +309,7 @@ cs:{
   t1:"Odvolání banu", d1:"Odvolej se proti aktivnímu banu na svém účtu.", t2:"Odvolání umlčení", d2:"Odvolej se proti aktivnímu umlčení na svém účtu.",
   t3:"Média", d3:"Požádej o výhody pro tvůrce obsahu po splnění požadavků.", t4:"Nahlásit hráče", d4:"Nahlas hráče, který porušuje pravidla.",
   t5:"Nahlásit chybu", d5:"Nahlas chybu nebo problém na serveru.", t6:"Problémy s připojením", d6:"Získej pomoc s připojením k serveru.",
-  useDc:"Pro pomoc použij Discord!", openDc:"Otevřít Discord", cancelSub:"Zrušit předplatné", enOnly:"Tyto zásady jsou dostupné pouze v angličtině.",
+  useDc:"Pro pomoc použij Discord!", openDc:"Otevřít Discord", cancelSub:"Spravovat předplatné", enOnly:"Tyto zásady jsou dostupné pouze v angličtině.",
   lang:"Jazyk", cur:"Měna", search:"Hledat", vat:"+ DPH"
 },
 ro:{
@@ -332,7 +332,7 @@ ro:{
   t1:"Contestație ban", d1:"Contestă un ban activ pe contul tău.", t2:"Contestație mute", d2:"Contestă un mute activ pe contul tău.",
   t3:"Media", d3:"Aplică pentru beneficii de creator după ce îndeplinești cerințele.", t4:"Raportează jucător", d4:"Raportează un jucător care încalcă regulile.",
   t5:"Raportează bug", d5:"Raportează un bug sau o problemă de pe server.", t6:"Probleme de conectare", d6:"Primește ajutor la conectarea la server.",
-  useDc:"Folosește Discord pentru ajutor!", openDc:"Deschide Discord", cancelSub:"Anulează abonamentul", enOnly:"Această politică este disponibilă doar în engleză.",
+  useDc:"Folosește Discord pentru ajutor!", openDc:"Deschide Discord", cancelSub:"Gestionează abonamentul", enOnly:"Această politică este disponibilă doar în engleză.",
   lang:"Limbă", cur:"Monedă", search:"Caută", vat:"+ TVA"
 },
 hu:{
@@ -355,7 +355,7 @@ hu:{
   t1:"Kitiltás fellebbezése", d1:"Fellebbezz a fiókodon lévő aktív kitiltás ellen.", t2:"Némítás fellebbezése", d2:"Fellebbezz a fiókodon lévő aktív némítás ellen.",
   t3:"Média", d3:"Jelentkezz tartalomkészítői előnyökért, ha teljesíted a feltételeket.", t4:"Játékos jelentése", d4:"Jelents egy szabályszegő játékost.",
   t5:"Hiba jelentése", d5:"Jelents egy hibát vagy problémát a szerveren.", t6:"Csatlakozási gondok", d6:"Segítség a szerverhez való csatlakozáshoz.",
-  useDc:"Segítségért használd a Discordot!", openDc:"Discord megnyitása", cancelSub:"Előfizetés lemondása", enOnly:"Ez a szabályzat csak angolul érhető el.",
+  useDc:"Segítségért használd a Discordot!", openDc:"Discord megnyitása", cancelSub:"Előfizetés kezelése", enOnly:"Ez a szabályzat csak angolul érhető el.",
   lang:"Nyelv", cur:"Pénznem", search:"Keresés", vat:"+ ÁFA"
 },
 sv:{
@@ -378,7 +378,7 @@ sv:{
   t1:"Överklaga ban", d1:"Överklaga en aktiv ban på ditt konto.", t2:"Överklaga mute", d2:"Överklaga en aktiv mute på ditt konto.",
   t3:"Media", d3:"Ansök om förmåner för innehållsskapare när du uppfyller kraven.", t4:"Rapportera spelare", d4:"Rapportera en spelare som bryter mot reglerna.",
   t5:"Rapportera bugg", d5:"Rapportera en bugg eller ett problem på servern.", t6:"Anslutningsproblem", d6:"Få hjälp att ansluta till servern.",
-  useDc:"Använd Discord för att få hjälp!", openDc:"Öppna Discord", cancelSub:"Avsluta prenumeration", enOnly:"Den här policyn finns bara på engelska.",
+  useDc:"Använd Discord för att få hjälp!", openDc:"Öppna Discord", cancelSub:"Hantera prenumeration", enOnly:"Den här policyn finns bara på engelska.",
   lang:"Språk", cur:"Valuta", search:"Sök", vat:"exkl. moms"
 },
 no:{
@@ -401,7 +401,7 @@ no:{
   t1:"Anke ban", d1:"Anke en aktiv ban på kontoen din.", t2:"Anke mute", d2:"Anke en aktiv mute på kontoen din.",
   t3:"Media", d3:"Søk om fordeler for innholdsskapere når du oppfyller kravene.", t4:"Rapporter spiller", d4:"Rapporter en spiller som bryter reglene.",
   t5:"Rapporter feil", d5:"Rapporter en feil eller et problem på serveren.", t6:"Tilkoblingsproblemer", d6:"Få hjelp til å koble til serveren.",
-  useDc:"Bruk Discord for å få hjelp!", openDc:"Åpne Discord", cancelSub:"Avslutt abonnement", enOnly:"Denne policyen finnes bare på engelsk.",
+  useDc:"Bruk Discord for å få hjelp!", openDc:"Åpne Discord", cancelSub:"Administrer abonnement", enOnly:"Denne policyen finnes bare på engelsk.",
   lang:"Språk", cur:"Valuta", search:"Søk", vat:"eks. mva"
 },
 da:{
@@ -424,7 +424,7 @@ da:{
   t1:"Anke ban", d1:"Anke en aktiv ban på din konto.", t2:"Anke mute", d2:"Anke en aktiv mute på din konto.",
   t3:"Medier", d3:"Søg om fordele for indholdsskabere, når du opfylder kravene.", t4:"Rapporter spiller", d4:"Rapporter en spiller, der bryder reglerne.",
   t5:"Rapporter fejl", d5:"Rapporter en fejl eller et problem på serveren.", t6:"Forbindelsesproblemer", d6:"Få hjælp til at forbinde til serveren.",
-  useDc:"Brug Discord for at få hjælp!", openDc:"Åbn Discord", cancelSub:"Opsig abonnement", enOnly:"Denne politik findes kun på engelsk.",
+  useDc:"Brug Discord for at få hjælp!", openDc:"Åbn Discord", cancelSub:"Administrer abonnement", enOnly:"Denne politik findes kun på engelsk.",
   lang:"Sprog", cur:"Valuta", search:"Søg", vat:"ekskl. moms"
 },
 fi:{
@@ -447,7 +447,7 @@ fi:{
   t1:"Porttikiellon valitus", d1:"Valita tilisi aktiivisesta porttikiellosta.", t2:"Mykistyksen valitus", d2:"Valita tilisi aktiivisesta mykistyksestä.",
   t3:"Media", d3:"Hae sisällöntuottajan etuja, kun täytät vaatimukset.", t4:"Ilmoita pelaajasta", d4:"Ilmoita pelaajasta, joka rikkoo sääntöjä.",
   t5:"Ilmoita bugista", d5:"Ilmoita palvelimella kohtaamastasi bugista tai ongelmasta.", t6:"Yhteysongelmat", d6:"Hae apua palvelimeen yhdistämiseen.",
-  useDc:"Käytä Discordia saadaksesi apua!", openDc:"Avaa Discord", cancelSub:"Peruuta tilaus", enOnly:"Tämä käytäntö on saatavilla vain englanniksi.",
+  useDc:"Käytä Discordia saadaksesi apua!", openDc:"Avaa Discord", cancelSub:"Hallinnoi tilausta", enOnly:"Tämä käytäntö on saatavilla vain englanniksi.",
   lang:"Kieli", cur:"Valuutta", search:"Hae", vat:"+ ALV"
 },
 el:{
@@ -470,7 +470,7 @@ el:{
   t1:"Ένσταση αποκλεισμού", d1:"Κάνε ένσταση για ενεργό αποκλεισμό στον λογαριασμό σου.", t2:"Ένσταση σίγασης", d2:"Κάνε ένσταση για ενεργή σίγαση στον λογαριασμό σου.",
   t3:"Media", d3:"Κάνε αίτηση για προνόμια δημιουργού περιεχομένου αφού καλύψεις τις προϋποθέσεις.", t4:"Αναφορά παίκτη", d4:"Ανάφερε παίκτη που παραβιάζει τους κανόνες.",
   t5:"Αναφορά σφάλματος", d5:"Ανάφερε σφάλμα ή πρόβλημα στον server.", t6:"Προβλήματα σύνδεσης", d6:"Βοήθεια για σύνδεση στον server.",
-  useDc:"Χρησιμοποίησε το Discord για βοήθεια!", openDc:"Άνοιγμα Discord", cancelSub:"Ακύρωση συνδρομής", enOnly:"Αυτή η πολιτική είναι διαθέσιμη μόνο στα αγγλικά.",
+  useDc:"Χρησιμοποίησε το Discord για βοήθεια!", openDc:"Άνοιγμα Discord", cancelSub:"Διαχείριση συνδρομής", enOnly:"Αυτή η πολιτική είναι διαθέσιμη μόνο στα αγγλικά.",
   lang:"Γλώσσα", cur:"Νόμισμα", search:"Αναζήτηση", vat:"+ ΦΠΑ"
 },
 ar:{
@@ -493,7 +493,7 @@ ar:{
   t1:"طعن في الحظر", d1:"قدّم طعنًا في حظر نشط على حسابك.", t2:"طعن في الكتم", d2:"قدّم طعنًا في كتم نشط على حسابك.",
   t3:"الإعلام", d3:"قدّم على مزايا صانعي المحتوى بعد استيفاء الشروط.", t4:"الإبلاغ عن لاعب", d4:"أبلغ عن لاعب يخالف القواعد.",
   t5:"الإبلاغ عن خطأ", d5:"أبلغ عن خطأ أو مشكلة واجهتها في السيرفر.", t6:"مشاكل الاتصال", d6:"احصل على مساعدة للاتصال بالسيرفر.",
-  useDc:"استخدم Discord للحصول على الدعم!", openDc:"افتح Discord", cancelSub:"إلغاء الاشتراك", enOnly:"هذه السياسة متوفرة باللغة الإنجليزية فقط.",
+  useDc:"استخدم Discord للحصول على الدعم!", openDc:"افتح Discord", cancelSub:"إدارة الاشتراك", enOnly:"هذه السياسة متوفرة باللغة الإنجليزية فقط.",
   lang:"اللغة", cur:"العملة", search:"بحث", vat:"+ ضريبة القيمة المضافة"
 },
 hi:{
@@ -516,7 +516,7 @@ hi:{
   t1:"बैन अपील", d1:"अपने अकाउंट पर लगे बैन के खिलाफ अपील करें।", t2:"म्यूट अपील", d2:"अपने अकाउंट पर लगे म्यूट के खिलाफ अपील करें।",
   t3:"मीडिया", d3:"शर्तें पूरी करने के बाद कंटेंट क्रिएटर लाभ के लिए आवेदन करें।", t4:"खिलाड़ी की रिपोर्ट", d4:"नियम तोड़ने वाले खिलाड़ी की रिपोर्ट करें।",
   t5:"बग रिपोर्ट", d5:"सर्वर पर मिली किसी बग या समस्या की रिपोर्ट करें।", t6:"कनेक्शन समस्याएँ", d6:"सर्वर से जुड़ने में मदद पाएँ।",
-  useDc:"मदद के लिए Discord का उपयोग करें!", openDc:"Discord खोलें", cancelSub:"सब्सक्रिप्शन रद्द करें", enOnly:"यह नीति केवल अंग्रेज़ी में उपलब्ध है।",
+  useDc:"मदद के लिए Discord का उपयोग करें!", openDc:"Discord खोलें", cancelSub:"सब्सक्रिप्शन प्रबंधित करें", enOnly:"यह नीति केवल अंग्रेज़ी में उपलब्ध है।",
   lang:"भाषा", cur:"मुद्रा", search:"खोजें", vat:"+ वैट"
 },
 id:{
@@ -539,7 +539,7 @@ id:{
   t1:"Banding Ban", d1:"Ajukan banding atas ban aktif di akunmu.", t2:"Banding Mute", d2:"Ajukan banding atas mute aktif di akunmu.",
   t3:"Media", d3:"Daftar untuk keuntungan kreator konten setelah memenuhi syarat.", t4:"Laporkan Pemain", d4:"Laporkan pemain lain yang melanggar aturan.",
   t5:"Laporkan Bug", d5:"Laporkan bug atau masalah yang kamu temui di server.", t6:"Masalah Koneksi", d6:"Dapatkan bantuan untuk terhubung ke server.",
-  useDc:"Gunakan Discord untuk mendapatkan bantuan kami!", openDc:"Buka Discord", cancelSub:"Batalkan langganan", enOnly:"Kebijakan ini hanya tersedia dalam bahasa Inggris.",
+  useDc:"Gunakan Discord untuk mendapatkan bantuan kami!", openDc:"Buka Discord", cancelSub:"Kelola langganan", enOnly:"Kebijakan ini hanya tersedia dalam bahasa Inggris.",
   lang:"Bahasa", cur:"Mata uang", search:"Cari", vat:"+ PPN"
 },
 vi:{
@@ -562,7 +562,7 @@ vi:{
   t1:"Kháng cáo ban", d1:"Kháng cáo lệnh ban đang có trên tài khoản.", t2:"Kháng cáo mute", d2:"Kháng cáo lệnh mute đang có trên tài khoản.",
   t3:"Truyền thông", d3:"Đăng ký quyền lợi nhà sáng tạo nội dung khi đủ điều kiện.", t4:"Báo cáo người chơi", d4:"Báo cáo người chơi vi phạm luật.",
   t5:"Báo lỗi", d5:"Báo cáo lỗi hoặc sự cố bạn gặp trên máy chủ.", t6:"Sự cố kết nối", d6:"Nhận trợ giúp kết nối vào máy chủ.",
-  useDc:"Dùng Discord để được hỗ trợ!", openDc:"Mở Discord", cancelSub:"Hủy gói đăng ký", enOnly:"Chính sách này chỉ có bằng tiếng Anh.",
+  useDc:"Dùng Discord để được hỗ trợ!", openDc:"Mở Discord", cancelSub:"Quản lý gói đăng ký", enOnly:"Chính sách này chỉ có bằng tiếng Anh.",
   lang:"Ngôn ngữ", cur:"Tiền tệ", search:"Tìm kiếm", vat:"+ thuế VAT"
 },
 th:{
@@ -585,7 +585,7 @@ th:{
   t1:"อุทธรณ์การแบน", d1:"อุทธรณ์การแบนที่มีอยู่ในบัญชีของคุณ", t2:"อุทธรณ์การปิดเสียง", d2:"อุทธรณ์การปิดเสียงที่มีอยู่ในบัญชีของคุณ",
   t3:"สื่อ", d3:"สมัครรับสิทธิพิเศษสำหรับครีเอเตอร์เมื่อผ่านเงื่อนไข", t4:"รายงานผู้เล่น", d4:"รายงานผู้เล่นที่ทำผิดกฎ",
   t5:"รายงานบั๊ก", d5:"รายงานบั๊กหรือปัญหาที่เจอในเซิร์ฟเวอร์", t6:"ปัญหาการเชื่อมต่อ", d6:"รับความช่วยเหลือในการเชื่อมต่อเซิร์ฟเวอร์",
-  useDc:"ใช้ Discord เพื่อรับความช่วยเหลือจากเรา!", openDc:"เปิด Discord", cancelSub:"ยกเลิกการสมัครสมาชิก", enOnly:"นโยบายนี้มีเฉพาะภาษาอังกฤษ",
+  useDc:"ใช้ Discord เพื่อรับความช่วยเหลือจากเรา!", openDc:"เปิด Discord", cancelSub:"จัดการการสมัครสมาชิก", enOnly:"นโยบายนี้มีเฉพาะภาษาอังกฤษ",
   lang:"ภาษา", cur:"สกุลเงิน", search:"ค้นหา", vat:"+ VAT"
 },
 fil:{
@@ -608,7 +608,7 @@ fil:{
   t1:"Apela sa Ban", d1:"Iapela ang aktibong ban sa account mo.", t2:"Apela sa Mute", d2:"Iapela ang aktibong mute sa account mo.",
   t3:"Media", d3:"Mag-apply para sa perks ng content creator kapag pasok ka sa requirements.", t4:"I-report ang Player", d4:"I-report ang player na lumalabag sa patakaran.",
   t5:"I-report ang Bug", d5:"I-report ang bug o problemang naranasan mo sa server.", t6:"Problema sa Koneksyon", d6:"Humingi ng tulong sa pagkonekta sa server.",
-  useDc:"Gamitin ang Discord para sa aming suporta!", openDc:"Buksan ang Discord", cancelSub:"Kanselahin ang subscription", enOnly:"Available lang sa English ang patakarang ito.",
+  useDc:"Gamitin ang Discord para sa aming suporta!", openDc:"Buksan ang Discord", cancelSub:"Pamahalaan ang subscription", enOnly:"Available lang sa English ang patakarang ito.",
   lang:"Wika", cur:"Currency", search:"Maghanap", vat:"+ VAT"
 },
 ja:{
@@ -631,7 +631,7 @@ ja:{
   t1:"BAN の異議申し立て", d1:"アカウントの BAN に異議を申し立てます。", t2:"ミュートの異議申し立て", d2:"アカウントのミュートに異議を申し立てます。",
   t3:"メディア", d3:"条件を満たしたらクリエイター特典に応募できます。", t4:"プレイヤー通報", d4:"ルール違反のプレイヤーを通報します。",
   t5:"バグ報告", d5:"サーバーで見つけたバグや問題を報告します。", t6:"接続の問題", d6:"サーバーへの接続のヘルプ。",
-  useDc:"サポートは Discord で！", openDc:"Discord を開く", cancelSub:"定期購読を解約する", enOnly:"このポリシーは英語のみです。",
+  useDc:"サポートは Discord で！", openDc:"Discord を開く", cancelSub:"定期購読を管理する", enOnly:"このポリシーは英語のみです。",
   lang:"言語", cur:"通貨", search:"検索", vat:"（税別）"
 },
 ko:{
@@ -654,7 +654,7 @@ ko:{
   t1:"밴 이의 신청", d1:"계정에 적용된 밴에 이의를 신청합니다.", t2:"뮤트 이의 신청", d2:"계정에 적용된 뮤트에 이의를 신청합니다.",
   t3:"미디어", d3:"조건을 충족하면 크리에이터 혜택을 신청하세요.", t4:"플레이어 신고", d4:"규칙을 어긴 플레이어를 신고합니다.",
   t5:"버그 신고", d5:"서버에서 겪은 버그나 문제를 신고합니다.", t6:"접속 문제", d6:"서버 접속에 대한 도움을 받으세요.",
-  useDc:"지원은 Discord에서 받으세요!", openDc:"Discord 열기", cancelSub:"구독 취소", enOnly:"이 정책은 영어로만 제공됩니다.",
+  useDc:"지원은 Discord에서 받으세요!", openDc:"Discord 열기", cancelSub:"구독 관리", enOnly:"이 정책은 영어로만 제공됩니다.",
   lang:"언어", cur:"통화", search:"검색", vat:"(VAT 별도)"
 },
 zh:{
@@ -677,7 +677,7 @@ zh:{
   t1:"封禁申诉", d1:"对账号当前的封禁提出申诉。", t2:"禁言申诉", d2:"对账号当前的禁言提出申诉。",
   t3:"媒体", d3:"满足要求后申请内容创作者福利。", t4:"举报玩家", d4:"举报违反规则的玩家。",
   t5:"报告错误", d5:"报告你在服务器上遇到的错误或问题。", t6:"连接问题", d6:"获取连接服务器的帮助。",
-  useDc:"请通过 Discord 获取帮助！", openDc:"打开 Discord", cancelSub:"取消订阅", enOnly:"此政策仅提供英文版本。",
+  useDc:"请通过 Discord 获取帮助！", openDc:"打开 Discord", cancelSub:"管理订阅", enOnly:"此政策仅提供英文版本。",
   lang:"语言", cur:"货币", search:"搜索", vat:"（不含增值税）"
 },
 "zh-TW":{
@@ -700,7 +700,7 @@ zh:{
   t1:"停權申訴", d1:"對帳號目前的停權提出申訴。", t2:"禁言申訴", d2:"對帳號目前的禁言提出申訴。",
   t3:"媒體", d3:"符合條件後申請內容創作者福利。", t4:"檢舉玩家", d4:"檢舉違反規則的玩家。",
   t5:"回報錯誤", d5:"回報你在伺服器上遇到的錯誤或問題。", t6:"連線問題", d6:"取得連線伺服器的協助。",
-  useDc:"請透過 Discord 取得協助！", openDc:"開啟 Discord", cancelSub:"取消訂閱", enOnly:"此政策僅提供英文版本。",
+  useDc:"請透過 Discord 取得協助！", openDc:"開啟 Discord", cancelSub:"管理訂閱", enOnly:"此政策僅提供英文版本。",
   lang:"語言", cur:"貨幣", search:"搜尋", vat:"（未稅）"
 }
 };

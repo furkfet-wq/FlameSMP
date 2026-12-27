@@ -232,7 +232,7 @@ const LEGAL = {
     <p>All Virtual Goods sold on this store are digital items delivered to the Minecraft account you name at checkout. You receive a limited, non-exclusive, revocable license to use them on the Flame SMP server only. They have no cash value.</p>
     <p>Virtual Goods are locked to the Minecraft username provided at checkout and cannot be moved, transferred, traded, shared, or reassigned to another account, player, or server. Please check the username before you pay.</p>
     <h4>3. Monthly Ranks (Subscriptions)</h4>
-    <p>Monthly ranks are charged every month until you cancel. Each paid month gives the rank and that month's Shards again. You can cancel at any time: use the <b>Cancel subscription</b> button on our Support page (the link is also at the bottom of every page), or ask us on Discord or by email. The rank then ends when the last paid month is over. If a payment fails and the subscription is cancelled, the rank is removed. If a payment is refunded or charged back, the rank is removed.</p>
+    <p>Monthly ranks are charged every month until you cancel. Each paid month gives the rank and that month's Shards again. You can cancel at any time: use the <b>Manage subscription</b> button on our Support page (the link is also at the bottom of every page), or ask us on Discord or by email. The rank then ends when the last paid month is over. If a payment fails and the subscription is cancelled, the rank is removed. If a payment is refunded or charged back, the rank is removed.</p>
     <h4>4. Server Rules and Disciplinary Actions</h4>
     <p>Purchasing Virtual Goods does not grant immunity from server rules or community standards. If your Minecraft account is muted, kicked, or banned from the server or Discord for breaking the rules, cheating, or safety guidelines, you lose access to your ranks, items, and perks for that time. No compensation or account transfer is given following a disciplinary action.</p>
     <p>A ban or any other punishment does not cancel a monthly rank. The subscription keeps running, and you keep being charged each month, until you cancel it yourself as described in section 3.</p>
@@ -291,7 +291,6 @@ function renderFooter(){
       <a href="store.html">${t('store')}</a>
       <a data-link="discord" target="_blank" rel="noopener">Discord</a>
       <a href="support.html">${t('support')}</a>
-      <a href="server.html">About the server</a>
       <a data-link="rules" target="_blank" rel="noopener">${t('rules')}</a>
       <a data-link="contact">${t('contact')}</a>
       <a href="?legal=privacy" data-legal="privacy">${t('privacy')}</a>
@@ -439,16 +438,10 @@ function startEmbers(){
   requestAnimationFrame(tick);
 }
 
-// look at another page background: add ?bg=<name> to an address (files in assets/bg)
-// castle1 to castle10 are the ones from art/castles.py; with ?bg=each every page shows its own and the links keep it
+// look at another page background: add ?bg=<name> to an address (files in assets/bg; castle1 to castle10 are from art/castles.py)
 {
-  const bg = new URLSearchParams(location.search).get('bg'), name = location.pathname.split('/').pop().replace('.html', '');
-  const each = { store: 'castle1', support: 'castle9', server: 'castle6' }[name] || 'castle2', pick = bg === 'each' ? each : bg;
-  if (/^castle([1-9]|10)$/.test(pick) || ['castles', 'lava', 'wall', 'items', 'cubes', 'flames'].includes(pick)) $('bg').href = `assets/bg/${pick}.css`;
-  if (bg === 'each') document.addEventListener('click', e => {
-    const a = e.target.closest('a[href]');
-    if (a && a.origin === location.origin && !a.search && a.pathname !== location.pathname) a.search = '?bg=each';
-  }, true);
+  const bg = new URLSearchParams(location.search).get('bg');
+  if (/^castle([1-9]|10)$/.test(bg) || ['castles', 'lava', 'wall', 'items', 'cubes', 'flames'].includes(bg)) $('bg').href = `assets/bg/${bg}.css`;
 }
 
 document.addEventListener('DOMContentLoaded', () => {
