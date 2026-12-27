@@ -1,5 +1,0 @@
-/* Page background "dots": a fine, even grid of dots. No scenery, so the page itself stands out.
-   .pattern-lit is the same pattern in light; hover.js shows it only around the mouse. */
-.pattern,.pattern-lit{inset:-30px;background:url(dots.svg) 50% 0/30px}
-.pattern-lit{background-image:url(dots-lit.svg)}
-.glow{inset:0;background:radial-gradient(70% 46% at 50% 0,rgba(255,138,60,.055),transparent 70%)}

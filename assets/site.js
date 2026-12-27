@@ -439,17 +439,14 @@ function startEmbers(){
   requestAnimationFrame(tick);
 }
 
-let quietBg = false;
 // look at another page background: add ?bg=<name> to an address (files in assets/bg)
 {
-  const bg = new URLSearchParams(location.search).get('bg'), quiet = ['logos', 'emblem', 'icons', 'map', 'dots', 'tiles'];
-  if (['castles', 'lava', 'wall', 'items', 'cubes', 'flames', ...quiet].includes(bg)) $('bg').href = `assets/bg/${bg}.css`;
-  // these have no embers and react to the mouse (assets/bg/logos.js: floating logos, assets/bg/hover.js: light around the mouse)
-  if (quiet.includes(bg)) { quietBg = true; const s = document.createElement('script'); s.src = `assets/bg/${bg === 'logos' ? 'logos' : 'hover'}.js`; document.head.appendChild(s); }
+  const bg = new URLSearchParams(location.search).get('bg');
+  if (['logo', 'castles', 'lava', 'wall', 'items', 'cubes', 'flames'].includes(bg)) $('bg').href = `assets/bg/${bg}.css`;
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  if (!quietBg) startEmbers();
+  if (!$('bg').href.includes('/logo.css')) startEmbers();   // the logo background stays calm
   renderFooter();
   buildLegal();
   document.querySelectorAll('[data-link]').forEach(a => { a.href = own(CONFIG.links, a.dataset.link) ? CONFIG.links[a.dataset.link] : '#'; });
