@@ -77,8 +77,8 @@ def ice(s):
     s.wall(30, 74, 38); crystal(s, 36, 15, 96); crystal(s, 80, 15, 88, 0, .4); crystal(s, 52, 28, 124); s.win(64, H - 80, 1, 8); s.win(68, H - 80, 1, 8); s.win(42, H - 60, 1, 6); s.win(86, H - 58, 1, 6); s.win(24, H - 44, 1, 5); s.win(102, H - 40, 1, 5); s.gate(57, 18, 26)
 def frozen(s): s.hill([(0, 24), (40, 30), (90, 16), (130, 8), (150, 0)], 6); s.tower(10, 18, 58, 'flat', [(8, 12), (8, 30, 0)], 24); s.wall(26, 34, 26, 24); s.tower(44, 20, 74, 'roof', [(5, 12), (13, 12), (9, 34)], 22, 30); s.house(74, 30, 17, 16, 14, [(6, 6), (20, 6)], 21); s.tree(118, 34, 6); s.tree(134, 26, 4); s.tree(152, 18)
 def vampire(s):                                    # thin crooked towers on a peak, bats
-    s.hill([(0, 26), (30, 36), (64, 60), (92, 46), (120, 14), (150, 0)], 8); s.wall(20, 80, 22, 40)
-    s.tower(14, 11, 50, 'roof', [(5, 10)], 32, 24); s.tower(34, 13, 58, 'roof', [(5, 12), (5, 32, 0)], 40, 28); s.tower(56, 15, 62, 'roof', [(6, 12), (6, 30), (6, 46, 0)], 54, 32); s.tower(52, 7, 26, 'roof', [(2, 8)], 84, 14); s.tower(82, 12, 44, 'roof', [(5, 10), (5, 26, 0)], 44, 26); s.arches(94, 40, 28, 14, 5, 10)
+    s.hill([(0, 26), (30, 36), (64, 60), (92, 46), (120, 14), (150, 0)], 8); s.wall(20, 80, 34, 28)
+    s.tower(14, 11, 60, 'roof', [(5, 10)], 22, 24); s.tower(34, 13, 58, 'roof', [(5, 12), (5, 32, 0)], 40, 28); s.tower(56, 15, 76, 'roof', [(6, 12), (6, 30), (6, 46, 0)], 40, 32); s.tower(82, 12, 44, 'roof', [(5, 10), (5, 26, 0)], 44, 26); s.arches(94, 40, 28, 14, 5, 10)
 def crypt(s): s.tree(20, 58, 0, True); s.tower(46, 20, 78, 'broken', [(8, 28), (8, 48, 0)], 0, 14); s.house(64, 34, 34, 26, 0, [(7, 12, 1, 8), (24, 12, 1, 8)]); s.gate(73, 15, 18); s.tree(116, 40, 0, True); s.shape({(x + i, H - 4 - j) for x, h in ((130, 14), (144, 10), (157, 12)) for i in range(7) for j in range(h) if not (j == h - 1 and i in (0, 6))}, False)
 def rock_below(s, a, b, top, depth):               # the underside of an island
     r = random.Random(depth); m = (a + b) / 2; half = (b - a) / 2; px = set(); n = 0
