@@ -1,0 +1,6 @@
+/* Page background "emblem": the shield with the sword in staggered rows, drifting slowly. No scenery, so the page itself stands out.
+   .pattern-lit is the same pattern in light; hover.js shows it only around the mouse. */
+.pattern,.pattern-lit{inset:-240px;background:url(emblem.svg) 50% 0/240px;animation:bgDrift 90s linear infinite}
+.pattern-lit{background-image:url(emblem-lit.svg)}
+.glow{inset:0;background:radial-gradient(70% 46% at 50% 0,rgba(255,138,60,.055),transparent 70%)}
+@keyframes bgDrift{to{transform:translate(240px,240px)}}

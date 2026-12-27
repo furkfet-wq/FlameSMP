@@ -439,17 +439,17 @@ function startEmbers(){
   requestAnimationFrame(tick);
 }
 
-let playBg = false;
+let quietBg = false;
 // look at another page background: add ?bg=<name> to an address (files in assets/bg)
 {
-  const bg = new URLSearchParams(location.search).get('bg'), play = ['fire', 'magma', 'volcano', 'forest', 'swords'];
-  if (['castles', 'lava', 'wall', 'items', 'cubes', 'flames', ...play].includes(bg)) $('bg').href = `assets/bg/${bg}.css${play.includes(bg) ? '?v=1' : ''}`;
-  // these react to the visitor: a light follows the mouse, two magma cubes jump around (assets/bg/play.js, instead of the embers)
-  if (play.includes(bg)) { playBg = true; const s = document.createElement('script'); s.src = 'assets/bg/play.js?v=1'; document.head.appendChild(s); }
+  const bg = new URLSearchParams(location.search).get('bg'), quiet = ['emblem', 'icons', 'map', 'dots', 'tiles'];
+  if (['castles', 'lava', 'wall', 'items', 'cubes', 'flames', ...quiet].includes(bg)) $('bg').href = `assets/bg/${bg}.css`;
+  // these have no embers; the pattern lights up around the mouse (assets/bg/hover.js)
+  if (quiet.includes(bg)) { quietBg = true; const s = document.createElement('script'); s.src = 'assets/bg/hover.js'; document.head.appendChild(s); }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  if (!playBg) startEmbers();
+  if (!quietBg) startEmbers();
   renderFooter();
   buildLegal();
   document.querySelectorAll('[data-link]').forEach(a => { a.href = own(CONFIG.links, a.dataset.link) ? CONFIG.links[a.dataset.link] : '#'; });
