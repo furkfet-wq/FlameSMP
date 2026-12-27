@@ -438,10 +438,10 @@ function startEmbers(){
   requestAnimationFrame(tick);
 }
 
-// look at another page background: add ?bg=<name> to an address (files in assets/bg; castle1 to castle10 are from art/castles.py, store1 to store10 from art/store.py)
+// look at another page background: add ?bg=<name> to an address (files in assets/bg; castle1 to castle10 are from art/castles.py, castle11 to castle20 from art/castles2.py)
 {
   const bg = new URLSearchParams(location.search).get('bg');
-  if (/^(castle|store)([1-9]|10)$/.test(bg) || ['castles', 'lava', 'wall', 'items', 'cubes', 'flames'].includes(bg)) $('bg').href = `assets/bg/${bg}.css`;
+  if (/^castle(1?[1-9]|10|20)$/.test(bg) || ['castles', 'lava', 'wall', 'items', 'cubes', 'flames'].includes(bg)) $('bg').href = `assets/bg/${bg}.css`;
 }
 
 document.addEventListener('DOMContentLoaded', () => {

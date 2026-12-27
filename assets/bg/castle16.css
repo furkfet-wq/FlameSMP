@@ -1,0 +1,10 @@
+/* Page background "castle16": inside the castle, a hall with a fireplace on the left and a stone knight on the right. Written by art/castles2.py, change it there. */
+.pattern,.glow{--s:3; /* size of one art pixel */ --l:min(0px,50vw - 810px);--r:min(0px,50vw - 810px)}
+@media (max-width:999px){ .pattern,.glow{--s:2;--l:-176px;--r:-176px} }
+@media (min-width:2200px){ .pattern,.glow{--s:4} }
+.pattern{inset:0;background:url(castle16-left-top.webp) left var(--l) top/calc(122px*var(--s)) auto no-repeat,url(castle16-right-top.webp) right var(--r) top/calc(122px*var(--s)) auto no-repeat,url(castle16-left.webp) left var(--l) bottom/calc(122px*var(--s)) auto no-repeat,url(castle16-right.webp) right var(--r) bottom/calc(122px*var(--s)) auto no-repeat,
+  radial-gradient(60% 46% at 50% 104%,rgba(255,96,28,.22),rgba(255,80,24,.08) 48%,transparent 74%),var(--bg)}
+.glow{inset:0}
+.glow::before{inset:0;background:url(castle16-left-lit.webp) left var(--l) bottom/calc(122px*var(--s)) auto no-repeat,url(castle16-right-lit.webp) right var(--r) bottom/calc(122px*var(--s)) auto no-repeat,
+  radial-gradient(26% 40% at 8% 88%,rgba(255,110,34,.16),transparent 72%),radial-gradient(22% 36% at 94% 60%,rgba(255,110,34,.10),transparent 72%);animation:bgPulse 4s ease-in-out infinite alternate}
+@keyframes bgPulse{from{opacity:1}to{opacity:.62}}
