@@ -1,0 +1,18 @@
+/* Page background "flames": faint flame circles, the look until 2026-12-27. */
+.pattern{inset:-220px;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg transform='translate(55 55)'%3E%3Ccircle r='27' fill='%231c1715'/%3E%3Cpath d='M0-18c7 7 12 12 12 20a12 12 0 0 1-24 0c0-6 3-9 6-11 0 4 2 7 4 7 0-7 1-11 2-16z' fill='%23302019'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg transform='translate(55 55)'%3E%3Ccircle r='27' fill='%231c1715'/%3E%3Cpath d='M0-18c7 7 12 12 12 20a12 12 0 0 1-24 0c0-6 3-9 6-11 0 4 2 7 4 7 0-7 1-11 2-16z' fill='%23302019'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:220px 220px;background-position:0 0,110px 110px;background-color:var(--bg);
+  animation:drift 120s linear infinite}
+@keyframes drift{to{transform:translate(220px,220px)}}
+.glow{inset:-10%;background:
+    radial-gradient(38% 32% at 18% 8%,rgba(255,90,31,.13),transparent 70%),
+    radial-gradient(34% 30% at 86% 78%,rgba(220,36,88,.09),transparent 70%),
+    radial-gradient(30% 26% at 60% 40%,rgba(255,150,40,.05),transparent 70%);
+  animation:glowMove 28s ease-in-out infinite alternate}
+@keyframes glowMove{
+  0%{transform:translate3d(0,0,0) scale(1)}
+  50%{transform:translate3d(4%,3%,0) scale(1.08)}
+  100%{transform:translate3d(-3%,-2%,0) scale(1.03)}
+}

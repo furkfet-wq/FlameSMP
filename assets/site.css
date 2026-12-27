@@ -56,26 +56,13 @@ img{display:block;max-width:100%}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 ::selection{background:var(--accent);color:#fff}
 
-/* calm drifting logo pattern behind everything */
-.pattern{position:fixed;inset:-220px;z-index:-1;pointer-events:none;
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg transform='translate(55 55)'%3E%3Ccircle r='27' fill='%231c1715'/%3E%3Cpath d='M0-18c7 7 12 12 12 20a12 12 0 0 1-24 0c0-6 3-9 6-11 0 4 2 7 4 7 0-7 1-11 2-16z' fill='%23302019'/%3E%3C/g%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg transform='translate(55 55)'%3E%3Ccircle r='27' fill='%231c1715'/%3E%3Cpath d='M0-18c7 7 12 12 12 20a12 12 0 0 1-24 0c0-6 3-9 6-11 0 4 2 7 4 7 0-7 1-11 2-16z' fill='%23302019'/%3E%3C/g%3E%3C/svg%3E");
-  background-size:220px 220px;background-position:0 0,110px 110px;background-color:var(--bg);
-  animation:drift 120s linear infinite}
-@keyframes drift{to{transform:translate(220px,220px)}}
-/* slow drifting warm light + rising embers (embers canvas is added by site.js) */
-.glow{position:fixed;inset:-10%;z-index:-1;pointer-events:none;
-  background:
-    radial-gradient(38% 32% at 18% 8%,rgba(255,90,31,.13),transparent 70%),
-    radial-gradient(34% 30% at 86% 78%,rgba(220,36,88,.09),transparent 70%),
-    radial-gradient(30% 26% at 60% 40%,rgba(255,150,40,.05),transparent 70%);
-  animation:glowMove 28s ease-in-out infinite alternate}
-@keyframes glowMove{
-  0%{transform:translate3d(0,0,0) scale(1)}
-  50%{transform:translate3d(4%,3%,0) scale(1.08)}
-  100%{transform:translate3d(-3%,-2%,0) scale(1.03)}
-}
+/* Page background: layers behind everything. What they show is in assets/bg/<name>.css: every page links one of
+   those files as id="bg". Another background for everybody = another file name there (castles, lava, wall, items,
+   cubes, or flames, the look before 2026-12-27). To only look at one, add ?bg=lava to an address (site.js). */
+.pattern,.glow{position:fixed;z-index:-1;pointer-events:none}
+.pattern,.pattern::before,.pattern::after,.glow,.glow::before,.glow::after{image-rendering:pixelated}
+.pattern::before,.pattern::after,.glow::before,.glow::after{content:"";position:absolute}
+/* rising embers, a canvas that site.js adds */
 .embers{position:fixed;inset:0;z-index:-1;pointer-events:none;width:100vw;height:100vh}
 
 /* =========================================================
@@ -89,7 +76,7 @@ img{display:block;max-width:100%}
 .tb-nav a{padding:6px 11px;border-radius:8px;font-size:13px;font-weight:600;color:#bdbdbd;transition:background .2s,color .2s}
 .tb-nav a:hover{color:#fff;background:#222}
 .tb-nav a.active{background:#2b1f15;color:var(--accent)}
-.tb-cta{margin-left:auto;display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;background:var(--accent);color:#1d0b00;font-weight:800;font-size:14px;white-space:nowrap;
+.tb-cta{margin-inline-start:auto;display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;background:var(--accent);color:#1d0b00;font-weight:800;font-size:14px;white-space:nowrap;
   box-shadow:inset 0 -3px 0 rgba(0,0,0,.18);transition:filter .2s,transform .15s}
 .tb-cta:hover{filter:brightness(1.08)}
 .tb-cta:active{transform:scale(.97)}
@@ -101,8 +88,8 @@ img{display:block;max-width:100%}
    LANGUAGE + CURRENCY PICKERS
    ========================================================= */
 .tools{display:flex;align-items:center;gap:8px}
-.topbar .tools{margin-left:auto}
-.topbar .tools + .tb-cta{margin-left:0}
+.topbar .tools{margin-inline-start:auto}
+.topbar .tools + .tb-cta{margin-inline-start:0}
 .home-tools{position:fixed;top:16px;right:18px;z-index:60}
 [dir="rtl"] .home-tools{right:auto;left:18px}
 .pick{position:relative}
@@ -174,7 +161,7 @@ img{display:block;max-width:100%}
 .mhead .ic img.contain{object-fit:contain;padding:3px}
 .mhead .mtitle{font-weight:800;font-size:19px;line-height:1.2}
 .kick{font-size:11px;font-weight:800;letter-spacing:1.5px;color:var(--accent);text-transform:uppercase;margin-top:3px}
-.mclose{margin-left:auto;width:34px;height:34px;flex:none;border-radius:50%;display:grid;place-items:center;color:#9a9a9a;transition:background .2s,color .2s}
+.mclose{margin-inline-start:auto;width:34px;height:34px;flex:none;border-radius:50%;display:grid;place-items:center;color:#9a9a9a;transition:background .2s,color .2s}
 .mclose:hover{background:#2c2c2c;color:#fff}
 .mclose svg{width:16px;height:16px}
 .mbody{overflow-y:auto;padding:20px 22px 24px;font-size:14px;line-height:1.65;color:#bdbdbd}
@@ -185,6 +172,26 @@ img{display:block;max-width:100%}
 .mbody li{margin-bottom:5px}
 .mbody b{color:#e9e9e9}
 .mfoot{padding:13px;border-top:1px solid var(--line);text-align:center;font-size:10.5px;letter-spacing:.6px;color:#666;text-transform:uppercase}
+
+/* =========================================================
+   SHARED PARTS
+   ========================================================= */
+/* Discord button (support + about) */
+.dc-btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:12px;background:#5865f2;color:#fff;font-weight:800;font-size:15px;
+  box-shadow:inset 0 -3px 0 rgba(0,0,0,.2);transition:filter .2s,transform .15s}
+.dc-btn:hover{filter:brightness(1.1)}
+.dc-btn:active{transform:scale(.97)}
+.dc-btn svg{width:20px;height:20px}
+/* server address boxes in Minecraft style (home + about) */
+.mc{display:grid;gap:4px;font-family:Tiny5,monospace}
+.mc label{color:#a7a7a7;font-size:22px;text-shadow:2px 2px 0 #2a2a2a}
+.mc button{display:block;width:100%;text-align:left;padding:8px 10px;background:#000;border:2px solid #a0a0a0;color:#fff;font-family:Tiny5,monospace;font-size:22px;margin-bottom:14px;transition:border-color .2s}
+.mc button:hover{border-color:#fff}
+.mc-row{display:flex;gap:10px}
+.mc-f{display:grid;gap:4px;align-content:start;min-width:0;flex:1 1 auto}
+.mc-port{flex:0 0 auto}
+.mc-f label{white-space:nowrap}
+@media (max-width:560px){ .mc label,.mc button{font-size:19px} }
 
 /* toast */
 .toast{position:fixed;left:50%;bottom:24px;z-index:200;transform:translate(-50%,150%);display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:12px;

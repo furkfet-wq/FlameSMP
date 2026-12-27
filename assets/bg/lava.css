@@ -1,0 +1,14 @@
+/* Page background "lava": a dark cave with a lava lake below and two lava falls. */
+.pattern,.glow{--s:3}
+@media (max-width:999px){ .pattern,.glow{--s:2} }
+.pattern{inset:0;background:url(lava-roof-far.webp) 40% 0/calc(224px*var(--s)) auto repeat-x,var(--bg)}
+.pattern::before{inset:0;background:radial-gradient(90% 52% at 50% 106%,rgba(255,92,24,.27),rgba(220,50,20,.10) 52%,transparent 78%);animation:bgPulse 6s ease-in-out infinite alternate}
+.pattern::after{left:0;right:0;top:calc(-48px*var(--s));bottom:0;
+  background:url(lava-fall.webp) max(18px,50vw - 660px) 0/calc(12px*var(--s)) auto repeat-y,url(lava-fall.webp) calc(100% - max(46px,50vw - 610px)) 0/calc(12px*var(--s)) auto repeat-y;animation:bgFall 2.6s linear infinite}
+.glow{inset:0;background:url(lava-roof.webp) 50% 0/calc(256px*var(--s)) auto repeat-x}
+.glow::before{left:0;right:calc(-192px*var(--s));bottom:0;height:calc(26px*var(--s));background:url(lava-lake-1.webp) 0 0/calc(192px*var(--s)) auto repeat-x;animation:bgLake 46s linear infinite}
+.glow::after{left:0;right:calc(-192px*var(--s));bottom:calc(-3px*var(--s));height:calc(16px*var(--s));background:url(lava-lake-2.webp) 0 0/calc(192px*var(--s)) auto repeat-x;animation:bgLake 27s linear infinite reverse}
+@media (max-width:999px){ .pattern::after{display:none} }
+@keyframes bgPulse{from{opacity:1}to{opacity:.62}}
+@keyframes bgFall{to{transform:translateY(calc(48px*var(--s)))}}
+@keyframes bgLake{to{transform:translateX(calc(-192px*var(--s)))}}

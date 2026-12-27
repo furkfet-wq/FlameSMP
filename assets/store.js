@@ -131,11 +131,14 @@ function crate(r, i){
     </g></svg>`;
 }
 
+/* keeps a name like Flame+ in one piece inside right to left text (Arabic showed +Flame) */
+const iso = s => '\u2068' + s + '\u2069';
+
 /* perk = [icon, translation key or 'sh' (shards) or 'raw', value] */
 function perkText(key, v){
   if (key === 'sh') return fmtN(v) + ' Shards';
   if (key === 'raw') return v;
-  return t(key, typeof v === 'number' ? fmtN(v) : v);
+  return t(key, typeof v === 'number' ? fmtN(v) : iso(v));
 }
 
 function renderProducts(first){
@@ -145,7 +148,7 @@ function renderProducts(first){
       ${r.featured ? '<span class="shine" aria-hidden="true"></span>' : ''}
       ${r.off ? `<span class="off-tag">${t('off', r.off)}</span>` : ''}
       <div>
-        <h3 class="rname"><img src="img/logo.webp" alt="">${r.name}</h3>
+        <h3 class="rname"><img src="img/logo.webp" alt="">${iso(r.name)}</h3>
         <div class="rprice">${money(r.price)} ${t(r.monthly ? 'perMonth' : 'oneTime')}</div>
         ${r.key ? '' : `<div class="rnote">${t(r.monthly ? 'renews' : 'lifetime')}</div>`}
         ${r.featured ? `<span class="save-chip">${t('mostShards')}</span>` : ''}
@@ -306,7 +309,7 @@ function fillCheckout(id){
   const p = product(id);
   $('coImg').src = p.img;
   $('coImg').className = p.cover ? '' : 'contain';
-  $('coTitle').textContent = p.title;
+  $('coTitle').textContent = iso(p.title);
   // show the converted estimate plus the real GBP amount that will be charged; prices are without VAT
   $('coPrice').textContent = (isConverted() ? `${money(p.gbp)} ${p.per} · ${gbpMoney(p.gbp)}` : `${gbpMoney(p.gbp)} ${p.per}`) + ' ' + t('vat');
   $('coHead').src = head(player, 38);

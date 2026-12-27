@@ -41,14 +41,71 @@
 </script>
 <link rel="icon" href="img/favicon.png">
 <link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=20261207b">
+<link rel="stylesheet" href="assets/site.css?v=20261227a">
+<link rel="stylesheet" id="bg" href="assets/bg/castles.css?v=20261227a">
 <style>
-.about{max-width:760px;margin:0 auto;padding:0 20px}
-.about h1{font-weight:900;font-size:40px;line-height:1.2;text-align:center;padding:56px 0 16px}
-.about .lead{color:#cfcfcf;font-size:17px;line-height:1.7;text-align:center;margin-bottom:28px}
-.about section{background:var(--card);border:1px solid #232323;border-radius:14px;padding:20px 24px;margin-bottom:14px}
-.about h2{font-weight:800;font-size:18px;margin-bottom:8px}
-.about p{color:#b5b5b5;font-size:15px;line-height:1.7}
+.about{width:min(1140px,100%);margin:0 auto;padding:0 20px}
+.ab-head{max-width:920px;margin:0 auto;padding:64px 0 36px;text-align:center}
+.ab-head h1{font-weight:900;font-size:clamp(30px,4.4vw,46px);line-height:1.14;letter-spacing:-.5px;text-wrap:balance}
+.ab-head p{color:#cfcfcf;font-size:17px;line-height:1.6;margin-top:16px;text-wrap:balance}
+
+/* one tile per question, in the order of the FAQ data above */
+.ab-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.ab{position:relative;grid-column:span 5;display:flex;flex-direction:column;align-items:flex-start;min-height:250px;padding:26px 28px;border-radius:22px;overflow:hidden;background:var(--card)}
+.ab.wide{grid-column:span 7}
+.ab.full{grid-column:1/-1}
+.ab h2{font-weight:800;font-size:25px;line-height:1.2;letter-spacing:-.2px}
+.ab p{margin-top:12px;color:#d0cbc8;font-size:15.5px;font-weight:500;line-height:1.65}
+.ab .no{display:block;margin-bottom:8px;color:#fff;font-weight:900;font-size:50px;line-height:1;letter-spacing:-1px}
+.ab .art{position:absolute;right:26px;bottom:22px;image-rendering:pixelated}
+
+.a-what{min-height:360px;justify-content:flex-end;background:linear-gradient(0deg,#120d0f 12%,rgba(18,13,15,.82) 42%,rgba(18,13,15,0) 80%),url(img/castle-left.webp) 50% 22%/cover}
+.a-what p{max-width:560px;color:#eae4e2}
+.a-join .mc{width:100%;margin-top:auto;padding-top:18px}
+.a-join .mc button:last-child{margin-bottom:4px}
+.a-crystal{background:radial-gradient(120% 120% at 88% 100%,#6a1a12 0%,#2a1210 48%,#1b1413 78%)}
+.a-crystal p{max-width:calc(100% - 150px)}
+.a-raid{background:radial-gradient(90% 120% at 86% 60%,#4a2c14 0%,#241a14 46%,#1c1816 76%)}
+.a-raid p{max-width:calc(100% - 232px)}
+.a-safe p{max-width:calc(100% - 172px)}
+.a-eco{min-height:270px;justify-content:center;padding:30px 36px;background:linear-gradient(100deg,#ffc471,#ff9a3c);color:#2a1406;box-shadow:inset 0 -5px 0 rgba(0,0,0,.18)}
+.a-eco p{max-width:560px;color:#2a1406;font-weight:600}
+.a-eco .art{right:44px;bottom:14px;width:240px;height:240px;image-rendering:auto;filter:drop-shadow(0 14px 16px rgba(60,20,0,.4))}
+.ab-buy{display:inline-flex;align-items:center;gap:9px;margin-top:20px;padding:13px 22px;border-radius:12px;background:#141414;color:#fff;font-weight:800;font-size:15px;transition:background .2s,transform .15s}
+.ab-buy:hover{background:#000}
+.ab-buy:active{transform:scale(.97)}
+.ab-buy svg{width:19px;height:19px}
+.a-safe{background:radial-gradient(80% 130% at 88% 50%,#4d2412 0%,#241713 50%,#1b1615 80%)}
+.a-safe .art{right:28px;bottom:26px}
+.a-world{min-height:286px;background:radial-gradient(110% 120% at 90% 90%,#2c4526 0%,#1d271a 48%,#191b18 80%)}
+.a-world p{max-width:calc(100% - 252px)}
+.a-dc{min-height:0;flex-direction:row;align-items:center;gap:26px;padding:30px 36px;background:linear-gradient(165deg,#1d2036,#16182a);box-shadow:inset 0 0 0 1px #262a45}
+.a-dc>svg{width:74px;height:74px;flex:none;color:#5865f2}
+.a-dc p{margin-top:6px;color:#c9cdf2}
+.a-dc .dc-btn{margin-left:auto;flex:none}
+
+@media (max-width:960px){
+  .ab,.ab.wide{grid-column:1/-1}
+  .ab{min-height:0}
+  .a-crystal,.a-raid,.a-safe,.a-world{min-height:236px}
+  .a-what{min-height:320px}
+  .a-eco p{max-width:calc(100% - 250px)}
+}
+@media (max-width:620px){
+  .ab-head{padding:40px 0 28px}
+  .ab{padding:22px 20px}
+  .ab h2{font-size:22px}
+  .ab .no{font-size:42px}
+  .a-crystal{min-height:252px}
+  .a-raid p,.a-safe p,.a-world p,.a-eco p{max-width:none}
+  .a-raid .art,.a-safe .art,.a-world .art,.a-eco .art{position:static;align-self:center;margin-top:18px}
+  .a-eco{align-items:stretch}
+  .a-eco .art{order:3;width:190px;height:190px;margin-top:8px}
+  .ab-buy{align-self:flex-start}
+  .a-dc{flex-direction:column;align-items:flex-start;gap:16px;padding:24px 20px}
+  .a-dc>svg{width:56px;height:56px}
+  .a-dc .dc-btn{margin-left:0}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://flamesmp-store.com/server.html", "url": "https://flamesmp-store.com/server.html", "name": "Flame SMP | Economy Minecraft SMP with No Crystal PvP (Java & Bedrock)", "isPartOf": {"@id": "https://flamesmp-store.com/#website"}, "about": {"@id": "https://flamesmp-store.com/#org"}, "dateModified": "2026-12-12", "mainEntity": [{"@type": "Question", "name": "What is Flame SMP?", "acceptedAnswer": {"@type": "Answer", "text": "Flame SMP is an economy survival Minecraft server for Java and Bedrock players. Crystal PvP is fully off and fights are balanced around swords. The mace is allowed, with a cooldown."}}, {"@type": "Question", "name": "How do I join?", "acceptedAnswer": {"@type": "Answer", "text": "Java: add the server flamesmp.me, version 1.21.11 or newer. Bedrock and consoles: address mc.flamesmp.me, port 12008. There is no whitelist. A real Minecraft account is needed."}}, {"@type": "Question", "name": "Is there crystal PvP?", "acceptedAnswer": {"@type": "Answer", "text": "No. Crystal PvP is fully off on Flame SMP."}}, {"@type": "Question", "name": "Is there land claiming?", "acceptedAnswer": {"@type": "Answer", "text": "No. There are no claims and no land protection, so raiding, stealing and griefing are allowed. Keep inventory is off: you drop your items when you die."}}, {"@type": "Question", "name": "How does the economy work?", "acceptedAnswer": {"@type": "Answer", "text": "You trade on the auction house, place buy orders and use the sell menu. You can earn shards for free by playing, every 24 hours and in other ways. Ranks and shards can also be bought in the store."}}, {"@type": "Question", "name": "What protects players from cheaters?", "acceptedAnswer": {"@type": "Answer", "text": "Anti-xray, anti-dupe and combat log protection are active, and blocked client mods get a player kicked."}}, {"@type": "Question", "name": "Does the world reset?", "acceptedAnswer": {"@type": "Answer", "text": "No. The server is permanent, with no season resets."}}, {"@type": "Question", "name": "Where is the Discord?", "acceptedAnswer": {"@type": "Answer", "text": "Join at discord.gg/95GuXDnyVC for support, announcements and the community."}}]}</script>
 </head>
@@ -71,21 +128,69 @@
 </header>
 
 <main class="about">
-  <h1>Flame SMP: an economy Minecraft SMP with no crystal PvP</h1>
-  <p class="lead">Survival for Java and Bedrock players. Join at flamesmp.me, or mc.flamesmp.me port 12008 on Bedrock.</p>
-  <section><h2>What is Flame SMP?</h2><p>Flame SMP is an economy survival Minecraft server for Java and Bedrock players. Crystal PvP is fully off and fights are balanced around swords. The mace is allowed, with a cooldown.</p></section>
-  <section><h2>How do I join?</h2><p>Java: add the server flamesmp.me, version 1.21.11 or newer. Bedrock and consoles: address mc.flamesmp.me, port 12008. There is no whitelist. A real Minecraft account is needed.</p></section>
-  <section><h2>Is there crystal PvP?</h2><p>No. Crystal PvP is fully off on Flame SMP.</p></section>
-  <section><h2>Is there land claiming?</h2><p>No. There are no claims and no land protection, so raiding, stealing and griefing are allowed. Keep inventory is off: you drop your items when you die.</p></section>
-  <section><h2>How does the economy work?</h2><p>You trade on the auction house, place buy orders and use the sell menu. You can earn shards for free by playing, every 24 hours and in other ways. Ranks and shards can also be bought in the store.</p></section>
-  <section><h2>What protects players from cheaters?</h2><p>Anti-xray, anti-dupe and combat log protection are active, and blocked client mods get a player kicked.</p></section>
-  <section><h2>Does the world reset?</h2><p>No. The server is permanent, with no season resets.</p></section>
-  <section><h2>Where is the Discord?</h2><p>Join at discord.gg/95GuXDnyVC for support, announcements and the community.</p></section>
+  <div class="ab-head rise" lang="en" dir="ltr">
+    <h1>Flame SMP: an economy Minecraft SMP with no crystal PvP</h1>
+    <p>Survival for Java and Bedrock players. Join at flamesmp.me, or mc.flamesmp.me port 12008 on Bedrock.</p>
+  </div>
+  <div class="ab-grid" lang="en" dir="ltr">
+    <section class="ab wide a-what rise" style="--d:60ms">
+      <h2>What is Flame SMP?</h2>
+      <p>Flame SMP is an economy survival Minecraft server for Java and Bedrock players. Crystal PvP is fully off and fights are balanced around swords. The mace is allowed, with a cooldown.</p>
+    </section>
+    <section class="ab a-join rise" style="--d:120ms">
+      <h2>How do I join?</h2>
+      <p>Java: add the server flamesmp.me, version 1.21.11 or newer. Bedrock and consoles: address mc.flamesmp.me, port 12008. There is no whitelist. A real Minecraft account is needed.</p>
+      <div class="mc">
+        <label for="mcJava" data-i18n="javaAddr">Java Address</label>
+        <button id="mcJava" data-copy="flamesmp.me">flamesmp.me</button>
+        <div class="mc-row">
+          <div class="mc-f"><label for="mcAddr" data-i18n="bedAddr">Bedrock Address</label>
+            <button id="mcAddr" data-copy="mc.flamesmp.me">mc.flamesmp.me</button></div>
+          <div class="mc-f mc-port"><label for="mcPort" data-i18n="srvPort">Bedrock Port</label>
+            <button id="mcPort" data-copy="12008">12008</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="ab a-crystal rise" style="--d:180ms">
+      <h2>Is there crystal PvP?</h2>
+      <p><b class="no">No.</b> Crystal PvP is fully off on Flame SMP.</p>
+      <img class="art" src="img/about-crystal.webp" width="120" height="168" alt="" loading="lazy" decoding="async">
+    </section>
+    <section class="ab wide a-raid rise" style="--d:240ms">
+      <h2>Is there land claiming?</h2>
+      <p><b class="no">No.</b> There are no claims and no land protection, so raiding, stealing and griefing are allowed. Keep inventory is off: you drop your items when you die.</p>
+      <img class="art" src="img/about-raid.webp" width="200" height="188" alt="" loading="lazy" decoding="async">
+    </section>
+    <section class="ab full a-eco rise" style="--d:300ms">
+      <h2>How does the economy work?</h2>
+      <p>You trade on the auction house, place buy orders and use the sell menu. You can earn shards for free by playing, every 24 hours and in other ways. Ranks and shards can also be bought in the store.</p>
+      <a class="ab-buy" href="store.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/></svg><span data-i18n="browse">Browse the store</span></a>
+      <img class="art" src="img/shard-4.webp" width="240" height="240" alt="" loading="lazy" decoding="async">
+    </section>
+    <section class="ab a-safe rise" style="--d:360ms">
+      <h2>What protects players from cheaters?</h2>
+      <p>Anti-xray, anti-dupe and combat log protection are active, and blocked client mods get a player kicked.</p>
+      <img class="art" src="img/about-shield.webp" width="144" height="174" alt="" loading="lazy" decoding="async">
+    </section>
+    <section class="ab wide a-world rise" style="--d:420ms">
+      <h2>Does the world reset?</h2>
+      <p><b class="no">No.</b> The server is permanent, with no season resets.</p>
+      <img class="art" src="img/about-world.webp" width="220" height="240" alt="" loading="lazy" decoding="async">
+    </section>
+    <section class="ab full a-dc rise" style="--d:480ms">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 5.2A17.6 17.6 0 0 0 15.2 3.8l-.6 1.2a16 16 0 0 0-5.2 0l-.6-1.2a17.6 17.6 0 0 0-4.4 1.4C1.6 9.4.8 13.5 1.2 17.5a17.8 17.8 0 0 0 5.4 2.7l1.1-1.8a11.4 11.4 0 0 1-1.8-.9l.4-.3a12.6 12.6 0 0 0 11.4 0l.4.3a11.4 11.4 0 0 1-1.8.9l1.1 1.8a17.8 17.8 0 0 0 5.4-2.7c.5-4.7-.8-8.7-3.2-12.3zM8.5 15.1c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2zm7 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2z"/></svg>
+      <div>
+        <h2>Where is the Discord?</h2>
+        <p>Join at discord.gg/95GuXDnyVC for support, announcements and the community.</p>
+      </div>
+      <a class="dc-btn" data-link="discord" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 5.2A17.6 17.6 0 0 0 15.2 3.8l-.6 1.2a16 16 0 0 0-5.2 0l-.6-1.2a17.6 17.6 0 0 0-4.4 1.4C1.6 9.4.8 13.5 1.2 17.5a17.8 17.8 0 0 0 5.4 2.7l1.1-1.8a11.4 11.4 0 0 1-1.8-.9l.4-.3a12.6 12.6 0 0 0 11.4 0l.4.3a11.4 11.4 0 0 1-1.8.9l1.1 1.8a17.8 17.8 0 0 0 5.4-2.7c.5-4.7-.8-8.7-3.2-12.3zM8.5 15.1c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2zm7 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2z"/></svg><span data-i18n="openDc">Open Discord</span></a>
+    </section>
+  </div>
 
   <footer id="footer" data-nosnippet></footer>
 </main>
 
-<script src="assets/i18n.js?v=20261216a"></script>
-<script src="assets/site.js?v=20261212a"></script>
+<script src="assets/i18n.js?v=20261227a"></script>
+<script src="assets/site.js?v=20261227a"></script>
 </body>
 </html>

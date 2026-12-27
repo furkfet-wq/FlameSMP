@@ -63,7 +63,8 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preload" href="img/banner-store.webp?v=6" as="image" fetchpriority="high">
 <link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=20261207b">
+<link rel="stylesheet" href="assets/site.css?v=20261227a">
+<link rel="stylesheet" id="bg" href="assets/bg/castles.css?v=20261227a">
 <style>
 .home{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:88px 20px 0}
 .bento{width:min(1100px,100%);display:grid;gap:24px}
@@ -122,14 +123,7 @@
 /* how to join (minecraft-style fields) */
 .t-join .bgimg{background-image:url(img/castle-right.webp);filter:blur(3px) brightness(.55);transform:scale(1.08)}
 .t-join:hover .bgimg{transform:scale(1.12)}
-.mc{position:absolute;left:18px;right:18px;top:66px;display:grid;gap:4px;font-family:Tiny5,monospace}
-.mc label{color:#a7a7a7;font-size:22px;text-shadow:2px 2px 0 #2a2a2a}
-.mc button{display:block;width:100%;text-align:left;padding:8px 10px;background:#000;border:2px solid #a0a0a0;color:#fff;font-family:Tiny5,monospace;font-size:22px;margin-bottom:14px;transition:border-color .2s}
-.mc button:hover{border-color:#fff}
-.mc-row{display:flex;gap:10px}
-.mc-f{display:grid;gap:4px;align-content:start;min-width:0;flex:1 1 auto}
-.mc-port{flex:0 0 auto}
-.mc-f label{white-space:nowrap}
+.mc{position:absolute;left:18px;right:18px;top:66px}
 .mc .cur{animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .t-join{cursor:pointer}
@@ -156,7 +150,6 @@
   .t-discord{height:220px}
   .tile h2{font-size:26px}
   .mc{top:62px}
-  .mc label,.mc button{font-size:19px}
   .t-support .sup-grid{grid-template-columns:repeat(3,62px);gap:12px}
   .sup-grid span{width:62px;height:62px;border-radius:16px}
   .sup-grid svg{width:28px;height:28px}
@@ -228,8 +221,8 @@
   <footer id="footer" data-nosnippet></footer>
 </main>
 
-<script src="assets/i18n.js?v=20261216a"></script>
-<script src="assets/site.js?v=20261212a"></script>
+<script src="assets/i18n.js?v=20261227a"></script>
+<script src="assets/site.js?v=20261227a"></script>
 <script src="assets/index.js?v=20261207b"></script>
 </body>
 </html>

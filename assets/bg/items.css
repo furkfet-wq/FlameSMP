@@ -1,0 +1,15 @@
+/* Page background "items": swords, shards, keys and chests float by, a few light up. */
+.pattern,.glow{--s:3}
+@media (max-width:999px){ .pattern,.glow{--s:2} }
+.pattern{inset:calc(-160px*var(--s)) 0 0 calc(-160px*var(--s));background:url(items.webp) 0 0/calc(160px*var(--s)) auto,var(--bg);animation:bgFloat 110s linear infinite}
+.pattern::before,.pattern::after{inset:0;background:url(items-lit-1.webp) 0 0/calc(160px*var(--s)) auto;animation:bgLight 5s ease-in-out infinite alternate}
+.pattern::after{background-image:url(items-lit-2.webp);animation-delay:-5s}
+.glow{inset:-10%;background:
+  radial-gradient(38% 32% at 18% 8%,rgba(255,90,31,.15),transparent 70%),
+  radial-gradient(34% 30% at 86% 78%,rgba(220,36,88,.10),transparent 70%),
+  radial-gradient(30% 26% at 60% 40%,rgba(255,150,40,.05),transparent 70%);animation:bgGlow 28s ease-in-out infinite alternate}
+@media (max-width:999px){ .pattern::before,.pattern::after{animation-name:bgLightSmall} }
+@keyframes bgLightSmall{from{opacity:.28}to{opacity:0}}
+@keyframes bgFloat{to{transform:translate(calc(160px*var(--s)),calc(160px*var(--s)))}}
+@keyframes bgLight{from{opacity:.34}to{opacity:0}}
+@keyframes bgGlow{50%{transform:translate3d(4%,3%,0) scale(1.08)}to{transform:translate3d(-3%,-2%,0) scale(1.03)}}

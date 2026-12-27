@@ -25,7 +25,9 @@ const CONFIG = {
     tiktok:    'https://www.tiktok.com/@thebesteditsztiktok',
     instagram: 'https://www.instagram.com/thebesteditszinsta',
     contact:   'mailto:support@flamesmp.me',
-    howToJoin: 'https://www.youtube.com/watch?v=froKL4lt_D8'
+    howToJoin: 'https://www.youtube.com/watch?v=froKL4lt_D8',
+    // Stripe's page for customers: they type the email they paid with and can cancel a monthly rank there
+    cancel:    'https://billing.stripe.com/p/login/eVq14o1A78DV93R36I1ZS00'
   }
 };
 
@@ -188,7 +190,7 @@ document.addEventListener('click', e => { if (!e.target.closest('.pick')) closeP
    ========================================================= */
 const LEGAL = {
   privacy: { title:'Privacy Policy', body:`
-    <p>This policy explains what information the Flame SMP store uses, why, and who else handles it. We keep it short and only say what we actually do. Last updated: 7 December 2026.</p>
+    <p>This policy explains what information the Flame SMP store uses, why, and who else handles it. We keep it short and only say what we actually do. Last updated: 27 December 2026.</p>
     <h4>1. What We Collect</h4>
     <ul>
       <li><b>Your Minecraft username</b> and whether you play Java or Bedrock. You type these in; we need them to deliver your purchase.</li>
@@ -202,8 +204,7 @@ const LEGAL = {
     <p>To work, the website and the store use these services. Each one receives your IP address when your browser contacts it, as any website does:</p>
     <ul>
       <li><b>Stripe</b> (payments): receives your payment details, email address and the Minecraft username you are buying for.</li>
-      <li><b>GitHub Pages</b> (hosts this website).</li>
-      <li><b>Cloudflare</b> (runs our delivery system and stores the order records described above).</li>
+      <li><b>Cloudflare</b> (hosts this website, runs our delivery system and stores the order records described above).</li>
       <li><b>mc-heads.net</b> (shows your Minecraft head picture; receives your Java username).</li>
       <li><b>api.mcsrvstat.us</b> (shows whether the server is online and how many players are on).</li>
       <li><b>Discord</b> (shows our Discord member count; support happens on our Discord server).</li>
@@ -231,9 +232,10 @@ const LEGAL = {
     <p>All Virtual Goods sold on this store are digital items delivered to the Minecraft account you name at checkout. You receive a limited, non-exclusive, revocable license to use them on the Flame SMP server only. They have no cash value.</p>
     <p>Virtual Goods are locked to the Minecraft username provided at checkout and cannot be moved, transferred, traded, shared, or reassigned to another account, player, or server. Please check the username before you pay.</p>
     <h4>3. Monthly Ranks (Subscriptions)</h4>
-    <p>Monthly ranks are charged every month until you cancel. Each paid month gives the rank and that month's Shards again. You can cancel at any time by contacting us on Discord or by email; the rank then ends when the last paid month is over. If a payment fails and the subscription is cancelled, the rank is removed. If a payment is refunded or charged back, the rank is removed.</p>
+    <p>Monthly ranks are charged every month until you cancel. Each paid month gives the rank and that month's Shards again. You can cancel at any time: use the <b>Cancel subscription</b> button on our Support page (the link is also at the bottom of every page), or ask us on Discord or by email. The rank then ends when the last paid month is over. If a payment fails and the subscription is cancelled, the rank is removed. If a payment is refunded or charged back, the rank is removed.</p>
     <h4>4. Server Rules and Disciplinary Actions</h4>
     <p>Purchasing Virtual Goods does not grant immunity from server rules or community standards. If your Minecraft account is muted, kicked, or banned from the server or Discord for breaking the rules, cheating, or safety guidelines, you lose access to your ranks, items, and perks for that time. No compensation or account transfer is given following a disciplinary action.</p>
+    <p>A ban or any other punishment does not cancel a monthly rank. The subscription keeps running, and you keep being charged each month, until you cancel it yourself as described in section 3.</p>
     <h4>5. Service Availability, Modifications, and Wipes</h4>
     <p>Virtual Goods exist only within the Flame SMP server. We may change, rebalance, update, or remove virtual items, rank features, or server mechanics to keep the game fair and working. Downtime, maintenance, or server resets/wipes do not entitle any account to transfers or replacements, except where the law says otherwise.</p>
     <h4>6. Chargebacks &amp; Fraud</h4>
@@ -295,6 +297,7 @@ function renderFooter(){
       <a href="?legal=privacy" data-legal="privacy">${t('privacy')}</a>
       <a href="?legal=terms" data-legal="terms">${t('terms')}</a>
       <a href="?legal=refund" data-legal="refund">${t('refund')}</a>
+      <a data-link="cancel" target="_blank" rel="noopener">${t('cancelSub')}</a>
     </nav>
     <a class="fmail" href="mailto:${CONFIG.supportEmail}">${t('support')}: ${CONFIG.supportEmail}</a>`;
 }
@@ -434,6 +437,12 @@ function startEmbers(){
   addEventListener('resize', size); size();
   document.addEventListener('visibilitychange', () => { run = !document.hidden; if (run){ last = performance.now(); requestAnimationFrame(tick); } });
   requestAnimationFrame(tick);
+}
+
+// look at another page background: add ?bg=<name> to an address (files in assets/bg)
+{
+  const bg = new URLSearchParams(location.search).get('bg');
+  if (['castles', 'lava', 'wall', 'items', 'cubes', 'flames'].includes(bg)) $('bg').href = `assets/bg/${bg}.css`;
 }
 
 document.addEventListener('DOMContentLoaded', () => {

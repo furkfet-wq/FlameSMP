@@ -1,0 +1,10 @@
+/* Page background "cubes": a field of blocks seen from above, some are red hot. */
+.pattern,.pattern::before,.pattern::after{image-rendering:auto}
+.pattern{inset:0;background:url(cubes.svg) 50% 0/336px 288px}
+.pattern::before,.pattern::after{inset:0;-webkit-mask:var(--sides);mask:var(--sides);--sides:linear-gradient(90deg,#000 calc(50% - 600px),rgba(0,0,0,.3) calc(50% - 420px),rgba(0,0,0,.3) calc(50% + 420px),#000 calc(50% + 600px));background:url(cubes-lit-1.svg) 50% 0/336px 288px;animation:bgHot 7s ease-in-out infinite alternate}
+.pattern::after{background-image:url(cubes-lit-2.svg);animation-delay:-7s}
+.glow{inset:0;background:
+  radial-gradient(80% 70% at 50% 45%,transparent 30%,rgba(12,11,11,.62)),
+  radial-gradient(40% 34% at 14% 6%,rgba(255,90,31,.18),transparent 70%),
+  radial-gradient(36% 32% at 88% 84%,rgba(255,70,40,.13),transparent 70%)}
+@keyframes bgHot{from{opacity:.62}to{opacity:.02}}

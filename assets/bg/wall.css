@@ -1,0 +1,16 @@
+/* Page background "wall": a wall of dark blocks with ores that light up, and two torches. */
+.pattern,.glow{--s:3}
+@media (max-width:999px){ .pattern,.glow{--s:2} }
+.pattern{inset:0;background:url(wall.webp) 50% 0/calc(160px*var(--s)) auto}
+.pattern::before,.pattern::after{inset:0;background:url(wall-lit-1.webp) 50% 0/calc(160px*var(--s)) auto;animation:bgOre 6s ease-in-out infinite alternate}
+.pattern::after{background-image:url(wall-lit-2.webp);animation-delay:-6s}
+.glow{inset:0;--x:max(4vw,50vw - 655px);--y:34vh;background:linear-gradient(rgba(14,12,11,.42),rgba(14,12,11,.42))}
+.glow::before{inset:0;background:
+  radial-gradient(330px 330px at calc(var(--x) + 14px) calc(var(--y) + 12px),rgba(255,150,60,.24),rgba(255,110,30,.09) 45%,transparent 72%),
+  radial-gradient(330px 330px at calc(100% - var(--x) - 14px) calc(var(--y) + 12px),rgba(255,150,60,.24),rgba(255,110,30,.09) 45%,transparent 72%);animation:bgFlicker 1.9s steps(6) infinite}
+.glow::after{left:0;right:0;top:var(--y);height:calc(20px*var(--s));
+  background:url(wall-torch.webp) left var(--x) top 0/calc(9px*var(--s)) auto no-repeat,url(wall-torch.webp) right var(--x) top 0/calc(9px*var(--s)) auto no-repeat;animation:bgTorch .7s steps(4) infinite}
+@media (max-width:999px){ .glow{--x:0px;--y:12vh} .glow::after{display:none} }
+@keyframes bgOre{from{opacity:.7}to{opacity:.05}}
+@keyframes bgFlicker{0%,100%{opacity:1}30%{opacity:.86}55%{opacity:.97}75%{opacity:.8}}
+@keyframes bgTorch{to{background-position:left var(--x) top calc(-80px*var(--s)),right var(--x) top calc(-80px*var(--s))}}
