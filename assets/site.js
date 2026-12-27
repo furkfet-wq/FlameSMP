@@ -442,10 +442,10 @@ function startEmbers(){
 let quietBg = false;
 // look at another page background: add ?bg=<name> to an address (files in assets/bg)
 {
-  const bg = new URLSearchParams(location.search).get('bg'), quiet = ['emblem', 'icons', 'map', 'dots', 'tiles'];
+  const bg = new URLSearchParams(location.search).get('bg'), quiet = ['logos', 'emblem', 'icons', 'map', 'dots', 'tiles'];
   if (['castles', 'lava', 'wall', 'items', 'cubes', 'flames', ...quiet].includes(bg)) $('bg').href = `assets/bg/${bg}.css`;
-  // these have no embers; the pattern lights up around the mouse (assets/bg/hover.js)
-  if (quiet.includes(bg)) { quietBg = true; const s = document.createElement('script'); s.src = 'assets/bg/hover.js'; document.head.appendChild(s); }
+  // these have no embers and react to the mouse (assets/bg/logos.js: floating logos, assets/bg/hover.js: light around the mouse)
+  if (quiet.includes(bg)) { quietBg = true; const s = document.createElement('script'); s.src = `assets/bg/${bg === 'logos' ? 'logos' : 'hover'}.js`; document.head.appendChild(s); }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
