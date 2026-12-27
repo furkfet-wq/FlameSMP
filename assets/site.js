@@ -440,13 +440,19 @@ function startEmbers(){
 }
 
 // look at another page background: add ?bg=<name> to an address (files in assets/bg)
+// castle1 to castle10 are the ones from art/castles.py; with ?bg=each every page shows its own and the links keep it
 {
-  const bg = new URLSearchParams(location.search).get('bg');
-  if (['logo', 'castles', 'lava', 'wall', 'items', 'cubes', 'flames'].includes(bg)) $('bg').href = `assets/bg/${bg}.css`;
+  const bg = new URLSearchParams(location.search).get('bg'), name = location.pathname.split('/').pop().replace('.html', '');
+  const each = { store: 'castle1', support: 'castle9', server: 'castle6' }[name] || 'castle2', pick = bg === 'each' ? each : bg;
+  if (/^castle([1-9]|10)$/.test(pick) || ['castles', 'lava', 'wall', 'items', 'cubes', 'flames'].includes(pick)) $('bg').href = `assets/bg/${pick}.css`;
+  if (bg === 'each') document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]');
+    if (a && a.origin === location.origin && !a.search && a.pathname !== location.pathname) a.search = '?bg=each';
+  }, true);
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  if (!$('bg').href.includes('/logo.css')) startEmbers();   // the logo background stays calm
+  startEmbers();
   renderFooter();
   buildLegal();
   document.querySelectorAll('[data-link]').forEach(a => { a.href = own(CONFIG.links, a.dataset.link) ? CONFIG.links[a.dataset.link] : '#'; });

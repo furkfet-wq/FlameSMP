@@ -269,4 +269,5 @@ def cubes():
         with open(os.path.join(OUT, n + '.svg'), 'w', encoding='utf-8', newline='\n') as f: f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}">{p}</svg>\n')
         print(n + '.svg', (W, H), os.path.getsize(os.path.join(OUT, n + '.svg')), 'bytes')
 
-items(); wall(); lava(); castles(); cubes(); print('all pictures', total, 'bytes')
+if __name__ == '__main__':
+    items(); wall(); lava(); castles(); cubes(); print('all pictures', total, 'bytes')

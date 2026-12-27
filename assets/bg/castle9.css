@@ -1,0 +1,17 @@
+/* Page background "castle9": a cathedral on the left, a chapel with graves on the right. Written by art/castles.py, change it there.
+   .pattern = sky, fire, smoke, far skyline.  .glow = the two places, their lights, their flags. */
+.pattern,.glow{--s:3; /* size of one art pixel */
+  --l:min(0px,50vw - 815px); --r:min(0px,50vw - 825px)} /* the high towers stay beside the page, not behind it */
+@media (max-width:999px){ .pattern,.glow{--s:2;--l:-190px;--r:-184px} }
+@media (min-width:2200px){ .pattern,.glow{--s:4} }
+.pattern{inset:0;background:
+  radial-gradient(60% 46% at 50% 104%,rgba(255,96,28,.27),rgba(255,80,24,.10) 48%,transparent 74%),
+  radial-gradient(38% 32% at 16% 2%,rgba(255,90,31,.10),transparent 70%),var(--bg)}
+.pattern::before{inset:0 0 0 calc(-256px*var(--s));background:url(castles-smoke.webp) 0 34%/calc(256px*var(--s)) auto repeat-x;animation:bgSmoke 150s linear infinite}
+.pattern::after{inset:auto 0 0;height:calc(70px*var(--s));background:url(castles-far.webp) 33% 100%/calc(480px*var(--s)) auto repeat-x}
+.glow{inset:auto 0 0;height:calc(150px*var(--s));
+  background:url(castle9-left.webp) left var(--l) bottom/calc(176px*var(--s)) auto no-repeat,url(castle9-right.webp) right var(--r) bottom/calc(176px*var(--s)) auto no-repeat}
+.glow::before{inset:0;background:url(castle9-left-lit.webp) left var(--l) bottom/calc(176px*var(--s)) auto no-repeat,url(castle9-right-lit.webp) right var(--r) bottom/calc(176px*var(--s)) auto no-repeat,
+  radial-gradient(50% 58% at 50% 110%,rgba(255,110,34,.13),transparent 72%);animation:bgPulse 5s ease-in-out infinite alternate}
+@keyframes bgSmoke{to{transform:translateX(calc(256px*var(--s)))}}
+@keyframes bgPulse{from{opacity:1}to{opacity:.6}}

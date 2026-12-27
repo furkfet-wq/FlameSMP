@@ -1,6 +1,0 @@
-/* Page background "logo": our logo, small and very dark, in staggered rows that drift slowly. Nothing reacts to the mouse.
-   The layer is one tile (220 x 380) bigger than the window and moves by exactly one tile, so it never jumps. */
-.pattern{inset:-380px 0 0 -220px;background:url(logo-tile.webp) 0 0/220px 380px;image-rendering:auto;opacity:.18;animation:logoDrift 28s linear -6s infinite}
-.glow{display:none}
-@keyframes logoDrift{to{transform:translate(220px,380px)}}
-@media(prefers-reduced-motion:reduce){.pattern{animation:none}}
