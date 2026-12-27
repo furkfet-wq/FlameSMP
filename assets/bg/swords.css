@@ -1,0 +1,12 @@
+/* Page background "swords": two burning swords in the ground, like the one in the logo.
+   .glow::before = the fire around them (12 pictures), .glow::after = ground and swords. */
+.pattern,.glow{--s:4;--c:clamp(88px,25vw - 280px,420px);--floor:36px} /* --c: from the edge to the middle of a sword */
+@media (max-width:999px){ .pattern,.glow{--s:3;--c:34px;--floor:26px} }
+.pattern{inset:0;background:linear-gradient(0deg,rgba(150,44,14,.28),rgba(110,30,12,.12) 36%,transparent 62%),var(--bg)}
+.glow{inset:auto 0 0;height:calc(124px*var(--s));overflow:hidden;--f:calc(var(--c) - 64px*var(--s));--w:calc(var(--c) - 32px*var(--s));
+  --in:545px;--m:linear-gradient(90deg,#000 calc(50% - var(--in) - 130px),rgba(0,0,0,.06) calc(50% - var(--in)),rgba(0,0,0,.06) calc(50% + var(--in)),#000 calc(50% + var(--in) + 130px));-webkit-mask-image:var(--m);mask-image:var(--m)} /* darker behind the text */
+body:has(.store-main) .glow{--in:438px} /* the store page is narrower */
+@media (max-width:999px){ body .glow{--m:none;opacity:.1} }
+.glow::before{left:0;right:0;top:0;height:calc(1488px*var(--s));background:url(sword-fire.webp) left var(--f) top 0/calc(128px*var(--s)) auto no-repeat,url(sword-fire.webp) right var(--f) top 0/calc(128px*var(--s)) auto no-repeat;animation:bgFire 1.2s steps(12) infinite}
+.glow::after{inset:0;background:url(sword-ground.webp) 50% 100%/calc(256px*var(--s)) auto repeat-x,url(sword.webp) left var(--w) bottom/calc(64px*var(--s)) auto no-repeat,url(sword.webp) right var(--w) bottom/calc(64px*var(--s)) auto no-repeat}
+@keyframes bgFire{to{transform:translateY(-100%)}}

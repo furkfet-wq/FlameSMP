@@ -1,0 +1,9 @@
+/* Page background "magma": dark ground with glowing cracks, darker in the middle behind the text. The cracks light up in turn. */
+.pattern,.glow{--s:3}
+@media (max-width:999px){ .pattern,.glow{--s:2} }
+.pattern{inset:0;background:url(magma.webp) 50% 0/calc(224px*var(--s)) auto}
+.pattern::before,.pattern::after{inset:0;background:url(magma-lit-1.webp) 50% 0/calc(224px*var(--s)) auto;animation:bgHeat 3.6s ease-in-out infinite alternate}
+.pattern::after{background-image:url(magma-lit-2.webp);animation-direction:alternate-reverse}
+.glow{inset:0;background:linear-gradient(90deg,transparent,rgba(18,15,14,.82) 24%,rgba(18,15,14,.82) 76%,transparent)}
+@media (max-width:999px){ .glow{background:rgba(18,15,14,.82)} }
+@keyframes bgHeat{from{opacity:1}to{opacity:.15}}
