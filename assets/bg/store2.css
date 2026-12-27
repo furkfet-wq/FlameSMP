@@ -1,0 +1,12 @@
+/* Page background "store2": loose flames that rise, bright below and gone at the top. Written by art/store.py, change it there. */
+.pattern,.glow{--s:3} /* size of one art pixel */
+@media (max-width:999px){ .pattern,.glow{--s:2} }
+@media (min-width:2200px){ .pattern,.glow{--s:4} }
+.pattern{inset:0;overflow:hidden;background:radial-gradient(38% 32% at 88% 84%,rgba(220,36,88,.10),transparent 70%),var(--bg)}
+.pattern::before{inset:0 0 calc(-128px*var(--s));background:url(store2-far.webp) 0 0/calc(128px*var(--s)) auto;animation:flFar 60s linear infinite}
+.pattern::after{inset:0 0 calc(-160px*var(--s));background:url(store2-near.webp) 50% 0/calc(192px*var(--s)) auto;animation:flNear 42s linear infinite}
+.glow{inset:0;background:linear-gradient(var(--bg) 10%,transparent 130%)}
+.glow::before{inset:0;background:radial-gradient(70% 42% at 50% 106%,rgba(255,96,28,.24),rgba(255,80,24,.08) 52%,transparent 76%);animation:flWarm 7s ease-in-out infinite alternate}
+@keyframes flFar{to{transform:translateY(calc(-128px*var(--s)))}}
+@keyframes flNear{to{transform:translateY(calc(-160px*var(--s)))}}
+@keyframes flWarm{from{opacity:.65}to{opacity:1}}
