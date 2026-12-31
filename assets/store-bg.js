@@ -17,9 +17,11 @@
       bg.href = on ? `assets/bg/castle${castle}.css?v=20261227a` : 'assets/bg/flames.css?v=20261227a';
       if (on && !own){ soft.href = 'assets/bg/store-soft.css?v=1'; bg.after(soft); } else soft.remove();
     },
+    particles(on){ root.dataset.fx = on ? 'on' : 'off'; }, // the yellow embers, on every background
     theme(name){ root.dataset.theme = name === 'light' ? 'light' : 'dark'; }
   };
   document.head.append(bg);
   storeLook.background(read('flame-bg') === 'on');
+  storeLook.particles(read('flame-fx') !== 'off');
   storeLook.theme(read('flame-theme'));
 }

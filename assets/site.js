@@ -417,6 +417,7 @@ function startEmbers(){
   function tick(now){
     if (!run) return;
     requestAnimationFrame(tick);
+    if (document.documentElement.dataset.fx === 'off') return; // switched off with the gear: draw nothing
     const dt = Math.min(.05, (now - last) / 1000 || 0); last = now;
     ctx.clearRect(0, 0, W, H);
     ctx.globalCompositeOperation = 'lighter';
