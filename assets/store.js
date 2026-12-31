@@ -156,7 +156,7 @@ function renderProducts(first){
       </div>
       ${r.loot
         ? `<ul class="loot">${r.loot.map(([img, n, nm], k) => `<li style="--k:${k}"><img src="${img}" alt="" loading="lazy" decoding="async"><b>${typeof n === 'number' ? fmtN(n) : n}</b><span>${nm}</span></li>`).join('')}</ul>`
-        : `<ul class="perks">${r.perks.map(([ic, key, v]) => `<li><span class="ic">${ic.includes('/') ? `<img src="${ic}" alt="">` : svg(ic === 'shard' ? 'gem' : ic)}</span>${perkText(key, v)}</li>`).join('')}</ul>`}
+        : `<ul class="perks">${r.perks.map(([ic, key, v]) => `<li><span class="ic">${ic === 'shard' ? '<img class="px" src="img/shard-icon.png" alt="">' : ic.includes('/') ? `<img src="${ic}" alt="">` : svg(ic)}</span>${perkText(key, v)}</li>`).join('')}</ul>`}
       <div class="rart" aria-hidden="true" style="--fd:-${i*1.5}s;--cg:${r.crest[1]}">${r.key ? crate(r, i) : crest(r, i, pre)}</div>
     </div>`;
   $('ranks').innerHTML = RANKS.map((r,i) => {

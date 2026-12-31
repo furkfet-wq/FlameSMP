@@ -1,0 +1,21 @@
+/* Store page only, on top of the castle that store-bg.js picked: soft clouds, fire light and embers behind the heading, a dark shade behind the cards. */
+.pattern::before{opacity:.42;filter:blur(calc(1.1px*var(--s)))}
+/* above the castles, behind the page: the fire light at the top and the shade behind the middle column */
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(62% 40% at 50% 0,rgba(255,92,28,.17),rgba(214,40,20,.10) 46%,transparent 78%),
+  radial-gradient(28% 22% at 50% 13%,rgba(255,140,50,.10),transparent 74%),
+  linear-gradient(90deg,transparent calc(50% - 590px),rgba(10,8,9,.55) calc(50% - 390px),rgba(10,8,9,.55) calc(50% + 390px),transparent calc(50% + 590px))}
+@media (max-width:999px){ body::after{background:
+  radial-gradient(110% 34% at 50% 0,rgba(255,92,28,.18),rgba(214,40,20,.09) 50%,transparent 80%),
+  linear-gradient(rgba(10,8,9,.38),rgba(10,8,9,.38))} }
+/* faint embers that rise behind the heading: one sheet of near dots and one of far dots, each a seamless loop */
+html::after{content:"";position:fixed;z-index:-1;pointer-events:none;left:0;right:0;top:0;height:380px;
+  -webkit-mask-image:radial-gradient(620px 50% at 50% 48%,#000 35%,transparent);mask-image:radial-gradient(620px 50% at 50% 48%,#000 35%,transparent);background:
+  radial-gradient(circle at 60px 40px,rgba(255,190,100,.85) 1.3px,rgba(255,96,30,.32) 2.4px,transparent 8px) 0 0/270px 280px,
+  radial-gradient(circle at 190px 150px,rgba(255,160,70,.8) 1.1px,rgba(255,80,26,.28) 2.2px,transparent 7px) 0 0/270px 280px,
+  radial-gradient(circle at 118px 226px,rgba(255,200,110,.85) 1.6px,rgba(255,104,34,.32) 3px,transparent 10px) 0 0/270px 280px,
+  radial-gradient(circle at 90px 70px,rgba(255,130,56,.55) 1px,rgba(255,70,24,.2) 2.2px,transparent 6px) 0 0/350px 260px,
+  radial-gradient(circle at 250px 190px,rgba(255,176,90,.5) 1.2px,rgba(255,90,30,.2) 2.4px,transparent 7px) 0 0/350px 260px;
+  animation:softRise 24s linear infinite}
+@keyframes softRise{to{background-position:0 -280px,0 -280px,0 -280px,0 -260px,0 -260px}}
+@media (prefers-reduced-motion:reduce){ html::after{animation:none} }
