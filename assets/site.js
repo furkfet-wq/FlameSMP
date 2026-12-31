@@ -25,7 +25,7 @@ const CONFIG = {
     tiktok:    'https://www.tiktok.com/@thebesteditsztiktok',
     instagram: 'https://www.instagram.com/thebesteditszinsta',
     contact:   'mailto:support@flamesmp.me',
-    howToJoin: 'https://www.youtube.com/watch?v=froKL4lt_D8',
+    howToJoin: 'https://www.youtube.com/watch?v=JNvLguEFFHc',
     // Stripe's page for customers: they type the email they paid with and can cancel a monthly rank there
     cancel:    'https://billing.stripe.com/p/login/eVq14o1A78DV93R36I1ZS00'
   }
