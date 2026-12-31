@@ -379,6 +379,11 @@ async function copyText(txt){
 /* =========================================================
    BACKGROUND EMBERS: a few soft sparks drifting slowly upward
    ========================================================= */
+// the visitor's choice in the gear (store and support page) counts on every page, and at once in other open tabs
+const readFx = () => { let v; try { v = localStorage.getItem('flame-fx'); } catch {} document.documentElement.dataset.fx = v === 'off' ? 'off' : 'on'; };
+readFx();
+addEventListener('storage', e => { if (e.key === 'flame-fx' || e.key === null) readFx(); });
+addEventListener('pageshow', e => { if (e.persisted) readFx(); }); // back button
 function startEmbers(){
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const cv = document.createElement('canvas');

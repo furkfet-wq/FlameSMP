@@ -15,8 +15,6 @@
 .set-pair button{min-width:52px;padding:6px 10px;border-radius:7px;font-size:12.5px;font-weight:700;color:#8a8a8a;transition:background .2s,color .2s}
 .set-pair button:hover{color:#e8e8e8}
 .set-pair button.on{background:var(--accent);color:#1d0b00}
-/* particles off: the ember canvas (site.js) and the ember sheet of the castles (bg/store-soft.css) */
-[data-fx=off] .embers,html[data-fx=off]::after{display:none}
 .set-sub{display:flex;align-items:center;gap:10px;margin-top:8px;padding:11px 10px;border-radius:9px;background:#d92d20;color:#fff;font-size:13.5px;font-weight:800;box-shadow:inset 0 -3px 0 rgba(0,0,0,.2);transition:filter .2s,transform .15s} /* the red of the same button on the support page */
 .set-sub:hover{filter:brightness(1.1)}
 .set-sub:active{transform:scale(.97)}

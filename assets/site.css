@@ -64,6 +64,7 @@ img{display:block;max-width:100%}
 .pattern::before,.pattern::after,.glow::before,.glow::after{content:"";position:absolute}
 /* rising embers, a canvas that site.js adds */
 .embers{position:fixed;inset:0;z-index:-1;pointer-events:none;width:100vw;height:100vh}
+html[data-fx=off] .embers,html[data-fx=off]::after{display:none} /* particles off (gear); ::after = the ember sheet of bg/store-soft.css */
 
 /* =========================================================
    TOP BAR (store + support pages)
